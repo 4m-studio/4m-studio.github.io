@@ -93,7 +93,7 @@
     },
     "mm_label": {
       "en": "MieMie, AvatarTracker's character. She follows your pointer; press to play a gesture.",
-      "zh": "随影的角色 MieMie。她会跟着你的鼠标看；点一下她会做动作。"
+      "zh": "随影的角色咩咩。她会跟着你的鼠标看；点一下她会做动作。"
     },
     "mm_live": {
       "en": "Tracking you",
@@ -113,7 +113,7 @@
     },
     "mm_actions": {
       "en": "MieMie gestures",
-      "zh": "MieMie 的动作"
+      "zh": "咩咩的动作"
     },
     "g_wave": {
       "en": "Wave",

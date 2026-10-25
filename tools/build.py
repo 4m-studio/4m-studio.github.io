@@ -203,8 +203,16 @@ GESTURES = [("wave", "👋"), ("heart", "🫶"), ("bigheart", "💗"), ("peace",
             ("clap", "👏"), ("dance", "💃"), ("surprised", "✨"), ("shy", "😳")]
 
 
-CAST = [("stick", "Stick"), ("miemie", "MieMie"), ("mika", "Mika"), ("mochi", "Mochi"), ("taro", "Taro"),
-        ("miemie3d", "MieMie"), ("zhuzhu", "Zhuzhu"), ("sampleb", "Sample B")]
+# Each language shows only its own names (no English on the zh pages): (id, {lang: button label}, {lang: full name}).
+CAST = [("stick", {"en": "Stick", "zh": "火柴人"}, None),
+        ("miemie", {"en": "MieMie", "zh": "咩咩"}, None),
+        ("mika", {"en": "Mika", "zh": "米卡"}, None),
+        ("mochi", {"en": "Mochi", "zh": "麻薯"}, None),
+        ("taro", {"en": "Taro", "zh": "芋头"}, None),
+        ("miemie3d", {"en": "MieMie", "zh": "咩咩"}, {"en": "MieMie 3D", "zh": "立体咩咩"}),
+        ("zhuzhu", {"en": "Zhuzhu", "zh": "猪猪"}, None),
+        ("sampleb", {"en": "Sample B", "zh": "贝贝"}, None)]
+CAST_TAG = {"en": "3D", "zh": "立体"}
 CAST_3D = {"mochi", "taro", "miemie3d", "zhuzhu", "sampleb"}
 STICK_ICON = ('<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">'
               '<circle cx="16" cy="11" r="7" fill="#14141c"/><path d="M13.4 9.6v2.2M18.6 9.6v2.2M13.6 14q2.4 1.6 4.8 0'
@@ -214,15 +222,17 @@ STICK_ICON = ('<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke
 def cast_switcher(lang, root):
     """Stick · MieMie · Mika · Mochi · Taro · MieMie 3D · Zhuzhu · AvatarSample B under the live stage (assets/js/cast.js swaps them on the same stage)."""
     btns = []
-    for cid, name in CAST:
+    for cid, names, full in CAST:
+        name = names[lang]
+        full_name = (full or names)[lang]
         av = (f'<span class="mm-cast__av mm-cast__av--stick" aria-hidden="true">{STICK_ICON}</span>' if cid == "stick" else
               f'<img class="mm-cast__av" src="{root}assets/img/avatartracker/cast-{cid}.webp" alt="" width="28" height="28" decoding="async">')
-        tag = '<em class="mm-cast__tag">3D</em>' if cid in CAST_3D else ""
-        btns.append(f'<button type="button" role="radio" aria-checked="{"true" if cid == "miemie" else "false"}" data-char="{cid}">{av}<span>{name}</span>{tag}</button>')
+        tag = f'<em class="mm-cast__tag">{CAST_TAG[lang]}</em>' if cid in CAST_3D else ""
+        btns.append(f'<button type="button" role="radio" aria-checked="{"true" if cid == "miemie" else "false"}" data-char="{cid}" data-name="{esc(full_name)}">{av}<span>{name}</span>{tag}</button>')
         if cid == "mika":
             # 2D characters on the first row, 3D on the second. On phones the 3D row wears one "3D" label
             # at its start instead of a tag on every button (all four fit on one line that way).
-            btns.append('<span class="mm-cast__br" aria-hidden="true"></span><em class="mm-cast__lbl" aria-hidden="true">3D</em>')
+            btns.append(f'<span class="mm-cast__br" aria-hidden="true"></span><em class="mm-cast__lbl" aria-hidden="true">{CAST_TAG[lang]}</em>')
     return f'<div class="mm-cast" data-cast role="radiogroup" aria-label="{esc(T("mm_cast", lang))}">{"".join(btns)}</div>'
 
 
@@ -875,21 +885,27 @@ def terms_page(lang):
     return page(lang, path, f'{T("legal_terms", lang)} · 4M Studio', T("terms_desc", lang), body)
 
 
-def not_found():
-    # Served for any missing URL, so every link here is root-absolute.
-    lang, path = "en", "404.html"
+def not_found(lang="en"):
+    """One language per page: /404.html in English (GitHub Pages serves it for every missing URL, so links are
+    root-absolute and a missing /zh/… URL hops to /zh/404.html), /zh/404.html in Chinese."""
+    path = "404.html"
+    home = "/" if lang == "en" else "/zh/"
     body = f'''<section class="section" style="min-height:70vh;display:grid;place-items:center;text-align:center">
   <div class="wrap">
     <p class="eyebrow" style="justify-content:center">404</p>
-    <h1 style="font-size:clamp(40px,7vw,76px)">{T("nf_h", "en")}<br><span class="grad-text" style="font-size:.6em">{T("nf_h", "zh")}</span></h1>
-    <p class="lede" style="margin-inline:auto">{T("nf_b", "en")}<br>{T("nf_b", "zh")}</p>
+    <h1 style="font-size:clamp(40px,7vw,76px)">{T("nf_h", lang)}</h1>
+    <p class="lede" style="margin-inline:auto">{T("nf_b", lang)}</p>
     <div class="hero__cta" style="justify-content:center">
-      <a class="btn btn--primary" href="/">{T("nf_btn", "en")}</a>
-      <a class="btn btn--ghost" href="/zh/">{T("nf_btn", "zh")}</a>
+      <a class="btn btn--primary" href="{home}">{T("nf_btn", lang)}</a>
     </div>
   </div>
 </section>'''
-    h = page(lang, path, T("nf_title", "en"), T("nf_b", "en"), body, alternates=False)
+    if lang == "en":
+        body = ('<script>if (/^\\/zh(\\/|$)/.test(location.pathname) && location.pathname !== "/zh/404.html") '
+                'location.replace("/zh/404.html");</script>\n') + body
+    h = page(lang, path, T("nf_title", lang), T("nf_b", lang), body, alternates=False)
+    if lang != "en":
+        return h.replace('href="../404.html"', 'href="/"')
     # rel_root("en","404.html") is "" — turn relative asset/page links into root-absolute ones.
     for attr in ('href="', 'src="'):
         h = h.replace(attr + "assets/", attr + "/assets/").replace(attr + "apps/", attr + "/apps/") \
@@ -920,6 +936,7 @@ def main():
         written.append(write(out_file(lang, "privacy/"), privacy_index(lang)))
         written.append(write(out_file(lang, "terms/"), terms_page(lang)))
     written.append(write("404.html", not_found()))
+    written.append(write("zh/404.html", not_found("zh")))
 
     urls = []
     for path in ([""] + [f"apps/{a['slug']}/" for a in APPS]

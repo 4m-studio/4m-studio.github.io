@@ -92,7 +92,7 @@
         },
         "body": {
           "en": "Tap Wardrobe in Live to change outfits without stopping the camera. MieMie and Mika get a hoodie, a sailor top and a sundress; MieMie 3D wears the same three in 3D; Mochi has overalls, a raincoat and a cozy look; Taro tries a bell collar or a scarf; Zhuzhu a tutu or a scarf; and Sample B comes in Mint and Midnight. Each character remembers what you picked.",
-          "zh": "在直播界面点「衣橱」就能换装，摄像头不用停。两个女孩角色（平面版和立体版都算）有连帽衫、水手服和小碎花裙；小熊有背带裤、雨衣和暖暖的毛线装；小猫可以戴铃铛项圈或围巾；小猪可以穿芭蕾纱裙或围巾；建模的立体人物有薄荷色和午夜色两套。每个角色都会记住你给它选的衣服。"
+          "zh": "在直播界面点「衣橱」就能换装，摄像头不用停。咩咩和米卡（平面版和立体版的咩咩都算）有连帽衫、水手服和小碎花裙；麻薯有背带裤、雨衣和暖暖的毛线装；芋头可以戴铃铛项圈或围巾；猪猪可以穿芭蕾纱裙或围巾；贝贝有薄荷色和午夜色两套。每个角色都会记住你给它选的衣服。"
         }
       },
       {
@@ -103,69 +103,69 @@
         },
         "body": {
           "en": "Turn on cat ears in the Wardrobe and they come alive: they perk up when you raise your brows, flatten back when you frown, droop when you look sad, flick when you blink and lag a little behind when you move your head. Works on MieMie, Mika, Mochi, MieMie 3D, Zhuzhu and Sample B.",
-          "zh": "在衣橱里打开猫耳朵，它们就活了：你一扬眉就竖起来，一皱眉就往后贴平，难过时耷拉下来，眨眼时抖一下，转头时还会慢半拍地跟上。除了火柴人和本来就是猫的小猫，每个角色都能戴。"
+          "zh": "在衣橱里打开猫耳朵，它们就活了：你一扬眉就竖起来，一皱眉就往后贴平，难过时耷拉下来，眨眼时抖一下，转头时还会慢半拍地跟上。除了火柴人和本来就是猫的芋头，每个角色都能戴。"
         }
       },
       {
         "date": "2026-10-19",
         "title": {
           "en": "Coming next: a modelled 3D human",
-          "zh": "即将到来：建模的 3D 人物"
+          "zh": "即将到来：建模的立体人物"
         },
         "body": {
           "en": "AvatarTracker can now drive a fully modelled character, with a real skeleton, a blend-shape face and hair that swings on its own. The first is AvatarSample B, pixiv's VRoid sample model. She's in test builds for now; pick Sample B on the AvatarTracker page to play with her.",
-          "zh": "随影现在可以驱动完整建模的角色了：真实骨骼、混合形状表情，头发还会自己摆动。第一位是 pixiv 的 VRoid 示例模型 AvatarSample B。她目前只在测试版里；在随影的页面上选 Sample B 就能和她玩。"
+          "zh": "随影现在可以驱动完整建模的角色了：真实骨骼、混合形状表情，头发还会自己摆动。第一位是贝贝，她来自 pixiv 的 VRoid 示例模型。她目前只在测试版里；在随影的页面上选贝贝就能和她玩。"
         }
       },
       {
         "date": "2026-10-14",
         "title": {
           "en": "Meet Zhuzhu, a 3D piglet",
-          "zh": "认识一下 Zhuzhu：一只 3D 小猪"
+          "zh": "认识一下猪猪：一只立体小猪"
         },
         "body": {
           "en": "A round pale-pink piglet with a bow on one ear. Her ears perk up when you raise your brows and flop forward when you frown, her snout sniffs and lifts when you smile or talk, and her corkscrew tail boings when she hops. Pick Zhuzhu on the AvatarTracker page to play with her.",
-          "zh": "一只圆滚滚的淡粉色小猪，一只耳朵上系着蝴蝶结。你一扬眉，它就竖起耳朵；一皱眉，耳朵就往前耷拉下来；你一笑或一说话，它的小鼻子就嗅一嗅、翘起来；它一蹦，卷卷的小尾巴也跟着弹。在随影的页面上选 Zhuzhu 就能和它玩。"
+          "zh": "一只圆滚滚的淡粉色小猪，一只耳朵上系着蝴蝶结。你一扬眉，它就竖起耳朵；一皱眉，耳朵就往前耷拉下来；你一笑或一说话，它的小鼻子就嗅一嗅、翘起来；它一蹦，卷卷的小尾巴也跟着弹。在随影的页面上选猪猪 就能和它玩。"
         }
       },
       {
         "date": "2026-10-12",
         "title": {
           "en": "MieMie, now in 3D",
-          "zh": "MieMie 来到了 3D"
+          "zh": "咩咩有了立体版"
         },
         "body": {
           "en": "Our MieMie, sculpted in 3D: a dark bob that swings when you tilt your head, a pearl clip, big lashed eyes, and her black tee and jeans. Pick MieMie 3D on the AvatarTracker page to play with her.",
-          "zh": "MieMie 有了 3D 版：一头深色波波头，你一歪头就跟着晃，还有珍珠发夹、带睫毛的大眼睛，和她的黑 T 恤配牛仔裤。在随影的页面上选 MieMie 3D 就能和她玩。"
+          "zh": "咩咩有了立体版：一头深色波波头，你一歪头就跟着晃，还有珍珠发夹、带睫毛的大眼睛，和她的黑色短袖配牛仔裤。在随影的页面上选立体咩咩就能和她玩。"
         }
       },
       {
         "date": "2026-10-07",
         "title": {
           "en": "Meet Taro, a chubby 3D cat",
-          "zh": "认识一下 Taro：一只圆滚滚的 3D 小猫"
+          "zh": "认识一下芋头：一只圆滚滚的立体小猫"
         },
         "body": {
           "en": "A round peach tabby whose ears perk up with your brows, whose eyes squint shut when you smile, and whose tail wags along. Pick Taro on the AvatarTracker page to play with him.",
-          "zh": "一只圆圆的桃色虎斑猫：你一扬眉，它就竖起耳朵；你一笑，它就眯起眼睛，尾巴也跟着摇。在随影的页面上选 Taro 就能和它玩。"
+          "zh": "一只圆圆的桃色虎斑猫：你一扬眉，它就竖起耳朵；你一笑，它就眯起眼睛，尾巴也跟着摇。在随影的页面上选芋头 就能和它玩。"
         }
       },
       {
         "date": "2026-10-02",
         "title": {
           "en": "Meet Mochi, our first 3D character",
-          "zh": "认识一下 Mochi：我们的第一个 3D 角色"
+          "zh": "认识一下麻薯：我们的第一个立体角色"
         },
         "body": {
           "en": "Bear ears, a sprout on top and a head that turns with yours in real 3D. You can play with Mochi right on the AvatarTracker page.",
-          "zh": "小熊耳朵、头顶小芽，你一转头，它就在真正的 3D 空间里跟着转。现在就能在随影的页面上和 Mochi 玩。"
+          "zh": "小熊耳朵、头顶小芽，你一转头，它就在真正的立体空间里跟着转。现在就能在随影的页面上和麻薯玩。"
         }
       },
       {
         "date": "2026-09",
         "title": {
           "en": "Meet MieMie, our first layered character",
-          "zh": "认识一下 MieMie：我们的第一个分层角色"
+          "zh": "认识一下咩咩：我们的第一个分层角色"
         },
         "body": {
           "en": "Blinking eyes, lip-sync, bouncy hair and arms that can finally wave, make a heart and throw a peace sign.",
@@ -201,7 +201,7 @@
         },
         "body": {
           "en": "A circle, two dots and a line: the very first AvatarTracker character. It proved the idea — your blinks, brows, mouth and head tilt, drawn back at you in real time. Stick is still in the app, and still the quickest way to see the tracking at work.",
-          "zh": "一个圆、两个点、一条线——这是随影的第一个角色。它验证了最初的想法：你的眨眼、眉毛、嘴型和歪头，都能实时画出来。火柴人至今仍在 App 里，也是看清面部追踪最直接的方式。"
+          "zh": "一个圆、两个点、一条线——这是随影的第一个角色。它验证了最初的想法：你的眨眼、眉毛、嘴型和歪头，都能实时画出来。火柴人至今仍在应用里，也是看清面部追踪最直接的方式。"
         },
         "points": [
           {
@@ -223,7 +223,7 @@
           "src": "avatartracker/mika-live.webp",
           "alt": {
             "en": "AvatarTracker live screen: Mika, a flat hand-drawn character with long dark hair and a blue top, waving with her raised arm; Wave is selected in the reaction bar",
-            "zh": "随影直播画面：长黑发、蓝上衣的手绘角色 Mika 抬手挥手，反应栏选中了“挥手”"
+            "zh": "随影直播画面：长黑发、蓝上衣的手绘角色米卡 抬手挥手，反应栏选中了“挥手”"
           },
           "w": 600,
           "h": 1304
@@ -238,7 +238,7 @@
         },
         "body": {
           "en": "Mika is drawn in clean shapes and flat colour, then cut into parts — eyes, lids, brows, three mouths, hair in front and behind, and arms with real elbows — so every piece can move on its own while your face drives it.",
-          "zh": "Mika 用简洁的形状和平涂色彩画成，再拆成一个个部件——眼睛、眼皮、眉毛、三种嘴型、前后两层头发，以及带关节的手臂——每一块都能单独动起来，由你的表情来驱动。"
+          "zh": "米卡用简洁的形状和平涂色彩画成，再拆成一个个部件——眼睛、眼皮、眉毛、三种嘴型、前后两层头发，以及带关节的手臂——每一块都能单独动起来，由你的表情来驱动。"
         },
         "points": [
           {
@@ -260,22 +260,22 @@
           "src": "avatartracker/miemie-live.webp",
           "alt": {
             "en": "AvatarTracker live screen: MieMie, a painted layered 2D character, smiling and making a finger heart beside her cheek; Heart is selected in the reaction bar",
-            "zh": "随影直播画面：精绘分层 2D 角色 MieMie 微笑着在脸颊旁比出指尖爱心，反应栏选中了“比心”"
+            "zh": "随影直播画面：精绘分层平面角色咩咩微笑着在脸颊旁比出指尖爱心，反应栏选中了“比心”"
           },
           "w": 600,
           "h": 1304
         },
         "step": {
           "en": "Layered 2D",
-          "zh": "分层 2D"
+          "zh": "分层平面"
         },
         "title": {
           "en": "Then she became a fully painted 2D character.",
-          "zh": "接着，她成了一个精绘的 2D 角色。"
+          "zh": "接着，她成了一个精绘的平面角色。"
         },
         "body": {
           "en": "MieMie is painted in full detail and split into 36 layers: lashes, irises and lids, three mouth shapes, hair that swings behind the head, and hands drawn for seven poses. Tap 🫶 and she makes a finger heart while she keeps blinking and talking with you.",
-          "zh": "MieMie 以完整细节绘制，拆成 36 个图层：睫毛、虹膜和眼皮，三种嘴型，会在脑后摆动的头发，还有七种姿势的手。点一下 🫶，她就比出指尖爱心，同时继续跟着你眨眼、说话。"
+          "zh": "咩咩以完整细节绘制，拆成 36 个图层：睫毛、虹膜和眼皮，三种嘴型，会在脑后摆动的头发，还有七种姿势的手。点一下 🫶，她就比出指尖爱心，同时继续跟着你眨眼、说话。"
         },
         "points": [
           {
@@ -297,27 +297,27 @@
           "src": "avatartracker/mochi-live.webp",
           "alt": {
             "en": "AvatarTracker live screen: Mochi, a round 3D character with bear ears, a sprout on its head and a blue body, gasping wide-eyed with its head turned; Excited is selected in the reaction bar",
-            "zh": "随影直播画面：圆滚滚的 3D 角色 Mochi，小熊耳朵、头顶小芽、蓝色身体，转着头睁大眼睛惊呼，反应栏选中了“兴奋”"
+            "zh": "随影直播画面：圆滚滚的立体角色麻薯，小熊耳朵、头顶小芽、蓝色身体，转着头睁大眼睛惊呼，反应栏选中了“兴奋”"
           },
           "w": 600,
           "h": 1304
         },
         "step": {
           "en": "3D",
-          "zh": "3D"
+          "zh": "立体"
         },
         "title": {
           "en": "And now, 3D: Mochi, Taro, MieMie and Zhuzhu.",
-          "zh": "现在，Mochi、Taro、MieMie 和 Zhuzhu 来到了 3D。"
+          "zh": "现在，麻薯、芋头、咩咩和猪猪有了立体版。"
         },
         "body": {
           "en": "Mochi is AvatarTracker's first 3D character: a round little face with bear ears and a sprout on top, built from soft 3D shapes and lit like a toy. Turn your head and Mochi turns in real depth, while the eyes, brows and mouth keep following yours. Then came Taro, a chubby peach tabby: his ears perk up with your brows, his eyes squint shut when you smile, and his tail wags along. And MieMie herself has a 3D twin now: her bob swings as you tilt your head, and she still waves, makes a heart and throws a peace sign. The newest is Zhuzhu, a round pink piglet with a bow: her ears perk and flop with your brows, her snout sniffs and lifts as you talk, and her corkscrew tail boings.",
-          "zh": "Mochi 是随影的第一个 3D 角色：圆圆的脸，一对小熊耳朵，头顶一棵小芽，由柔和的 3D 形状搭成，像玩具一样打光。你一转头，Mochi 就在真正的立体空间里转过来，眼睛、眉毛和嘴巴依然跟着你。随后加入的 Taro 是一只圆滚滚的桃色虎斑猫：你一扬眉，它就竖起耳朵；你一笑，它就眯起眼睛，尾巴也跟着摇。MieMie 本人也有了 3D 版：你一歪头，她的波波头就跟着晃，挥手、比心、比耶一样不少。最新加入的是 Zhuzhu，一只系着蝴蝶结的圆滚滚粉色小猪：耳朵随你的眉毛竖起、耷拉，你一说话它的小鼻子就嗅一嗅、翘起来，卷卷的小尾巴还会一弹一弹。"
+          "zh": "麻薯是随影的第一个立体角色：圆圆的脸，一对小熊耳朵，头顶一棵小芽，由柔和的立体形状搭成，像玩具一样打光。你一转头，麻薯就在真正的立体空间里转过来，眼睛、眉毛和嘴巴依然跟着你。随后加入的芋头是一只圆滚滚的桃色虎斑猫：你一扬眉，它就竖起耳朵；你一笑，它就眯起眼睛，尾巴也跟着摇。咩咩本人也有了立体版：你一歪头，她的波波头就跟着晃，挥手、比心、比耶一样不少。最新加入的是猪猪，一只系着蝴蝶结的圆滚滚粉色小猪：耳朵随你的眉毛竖起、耷拉，你一说话它的小鼻子就嗅一嗅、翘起来，卷卷的小尾巴还会一弹一弹。"
         },
         "points": [
           {
             "en": "Turns in real 3D as your head moves",
-            "zh": "随你转头，在 3D 空间里转动"
+            "zh": "随你转头，在立体空间里转动"
           },
           {
             "en": "Arms that keep clear of the head and body",
@@ -325,7 +325,7 @@
           },
           {
             "en": "The same seven reactions, with a 3D heart for 🫶",
-            "zh": "同样的七种反应，🫶 会冒出一颗 3D 爱心"
+            "zh": "同样的七种反应，🫶 会冒出一颗立体爱心"
           }
         ]
       },
@@ -334,7 +334,7 @@
           "src": "avatartracker/sampleb-live.webp",
           "alt": {
             "en": "AvatarTracker live screen in a test build: AvatarSample B, a modelled 3D girl with long purple twin tails, black bow ribbons, star hair clips, a choker and an open varsity jacket, smiling at the camera above the reaction bar",
-            "zh": "随影测试版的直播画面：建模 3D 女孩 AvatarSample B，紫色长双马尾、黑色蝴蝶结发带、星星发夹、项圈和敞开的棒球夹克，对着镜头微笑，下方是反应栏"
+            "zh": "随影测试版的直播画面：建模立体女孩贝贝，紫色长双马尾、黑色蝴蝶结发带、星星发夹、项圈和敞开的棒球夹克，对着镜头微笑，下方是反应栏"
           },
           "w": 600,
           "h": 1304,
@@ -346,11 +346,11 @@
         },
         "title": {
           "en": "Next: a fully modelled 3D human.",
-          "zh": "下一步：完整建模的 3D 人物。"
+          "zh": "下一步：完整建模的立体人物。"
         },
         "body": {
           "en": "The characters so far were drawn or built from simple shapes. Now AvatarTracker can also take a modelled character: a rigged 3D model with a real skeleton, a face made of blend shapes, and hair that moves on its own spring bones. The first is AvatarSample B, pixiv's VRoid sample model. Her blinks, mouth and brows follow yours, her head turns with yours, her long hair and bows swing as she moves, and she waves, makes a heart and throws a peace sign like the rest of the cast. She is still in development and only in test builds, but you can play with her at the top of this page: pick Sample B.",
-          "zh": "之前的角色，要么是画出来的，要么是用简单形状搭成的。现在，随影也能使用建模角色了：带真实骨骼的 3D 模型，用混合形状做出的脸，以及靠弹簧骨骼自己摆动的头发。第一位是 pixiv 的 VRoid 示例模型 AvatarSample B。她跟着你眨眼、张嘴、挑眉，跟着你转头；她一动，长发和蝴蝶结就跟着摆；挥手、比心、比耶，和其他角色一样不少。她还在开发中，目前只在测试版里，不过你现在就能在本页顶部和她玩：选 Sample B。"
+          "zh": "之前的角色，要么是画出来的，要么是用简单形状搭成的。现在，随影也能使用建模角色了：带真实骨骼的立体模型，用混合形状做出的脸，以及靠弹簧骨骼自己摆动的头发。第一位是贝贝，她来自 pixiv 的 VRoid 示例模型。她跟着你眨眼、张嘴、挑眉，跟着你转头；她一动，长发和蝴蝶结就跟着摆；挥手、比心、比耶，和其他角色一样不少。她还在开发中，目前只在测试版里，不过你现在就能在本页顶部和她玩：选贝贝。"
         },
         "points": [
           {
@@ -376,7 +376,7 @@
           "src": "avatartracker/home.webp",
           "alt": {
             "en": "AvatarTracker home screen: Taro, a chubby peach 3D cat, on the stage card with a Tracking you badge, the Go Live button, and the avatar row with Stick, Mochi 3D, Taro 3D and MieMie",
-            "zh": "随影首页：舞台卡片上圆滚滚的桃色 3D 小猫 Taro 和“正在追踪”标记、Go Live 按钮，以及火柴人、Mochi 3D、Taro 3D 和 MieMie 的角色栏"
+            "zh": "随影首页：舞台卡片上圆滚滚的桃色立体小猫芋头和“正在追踪”标记、开播按钮，以及火柴人、麻薯、芋头和咩咩的角色栏"
           },
           "w": 600,
           "h": 1304
@@ -391,7 +391,7 @@
         },
         "body": {
           "en": "Home keeps every character in one row: Stick, Mochi, Taro, MieMie 3D, Zhuzhu, MieMie and Mika. Pick one and Go Live — switching never restarts the camera.",
-          "zh": "首页把所有角色放在同一排：火柴人、Mochi、Taro、MieMie 3D、Zhuzhu、MieMie 和 Mika。选一个，点 Go Live 就开播，切换角色也不会重启摄像头。"
+          "zh": "首页把所有角色放在同一排：火柴人、麻薯、芋头、立体咩咩、猪猪、咩咩和米卡。选一个，点开播按钮就开始直播，切换角色也不会重启摄像头。"
         },
         "points": [
           {
@@ -404,7 +404,7 @@
           },
           {
             "en": "2D and 3D characters side by side",
-            "zh": "2D 与 3D 角色并排可选"
+            "zh": "平面与立体角色并排可选"
           }
         ]
       }

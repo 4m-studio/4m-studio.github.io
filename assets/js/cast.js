@@ -305,7 +305,7 @@
         var stage = self.root.querySelector('.mm-stage');
         var note = document.createElement('span');
         note.className = 'mm-loading';
-        note.textContent = lang() === 'zh' ? '正在加载 3D…' : 'Loading 3D…';
+        note.textContent = lang() === 'zh' ? '正在加载立体角色…' : 'Loading 3D…';
         stage.appendChild(note);
         st.note = note;
         if (o.dev) {
@@ -317,15 +317,15 @@
           st.dev = dev;
         }
         var failed = function () {
-          note.textContent = lang() === 'zh' ? '3D 加载失败，请刷新重试' : 'Couldn’t load 3D — try reloading';
+          note.textContent = lang() === 'zh' ? '立体角色加载失败，请刷新重试' : 'Couldn’t load 3D — try reloading';
         };
         load3D(self.root).then(function (mod) {
           if (self.dead) return;
           // A modelled character (o.model) is fetched on top of the bundle and reports how far it got.
           var extra = o.model ? { url: new URL(self.root.getAttribute(o.model), document.baseURI).href,
-            onProgress: function (f) { if (!self.dead) note.textContent = (lang() === 'zh' ? '正在加载 3D… ' : 'Loading 3D… ') + Math.round(f * 100) + '%'; } } : undefined;
+            onProgress: function (f) { if (!self.dead) note.textContent = (lang() === 'zh' ? '正在加载立体角色… ' : 'Loading 3D… ') + Math.round(f * 100) + '%'; } } : undefined;
           try { st.char3d = mod[o.factory](fig, VIEW, extra); }
-          catch (e) { note.textContent = lang() === 'zh' ? '这台设备无法显示 3D' : '3D isn’t available on this device'; return; }
+          catch (e) { note.textContent = lang() === 'zh' ? '这台设备无法显示立体角色' : '3D isn’t available on this device'; return; }
           st.char3d.setSize(st.css[0], st.css[1], window.devicePixelRatio || 1);
           Promise.resolve(st.char3d.ready).then(function () {
             if (self.dead) return;
@@ -408,6 +408,8 @@
       var stage = root.querySelector('.mm-stage'), actions = root.querySelector('.mm-actions');
       var labels = { stage: stage && stage.getAttribute('aria-label'), actions: actions && actions.getAttribute('aria-label') };
       var buttons = bar.querySelectorAll('[data-char]');
+      var first = bar.querySelector('[data-char="miemie"]');
+      var baseName = (first && first.getAttribute('data-name')) || 'MieMie';
       function select(id) {
         var cur = root.__miemie, def = DEFS[id];
         if (!def || (cur && cur.def.id === id)) return;
@@ -419,9 +421,11 @@
         root.__miemie = new M.Character(root, def);
         root.setAttribute('data-char', id);
         buttons.forEach(function (b) { b.setAttribute('aria-checked', String(b.getAttribute('data-char') === id)); });
-        var name = def.name || 'MieMie';
-        if (stage && labels.stage) stage.setAttribute('aria-label', labels.stage.split('MieMie').join(name));
-        if (actions && labels.actions) actions.setAttribute('aria-label', labels.actions.split('MieMie').join(name));
+        // The page's labels name MieMie in its own language; swap in the picked character's name (data-name).
+        var pick = bar.querySelector('[data-char="' + id + '"]');
+        var name = (pick && pick.getAttribute('data-name')) || def.name || baseName;
+        if (stage && labels.stage) stage.setAttribute('aria-label', labels.stage.split(baseName).join(name));
+        if (actions && labels.actions) actions.setAttribute('aria-label', labels.actions.split(baseName).join(name));
       }
       buttons.forEach(function (b) {
         b.addEventListener('click', function () { select(b.getAttribute('data-char')); });
