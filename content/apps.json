@@ -85,6 +85,28 @@
     ],
     "news": [
       {
+        "date": "2026-10-24",
+        "title": {
+          "en": "New: a wardrobe for every character",
+          "zh": "新功能：每个角色都有了衣橱"
+        },
+        "body": {
+          "en": "Tap Wardrobe in Live to change outfits without stopping the camera. MieMie and Mika get a hoodie, a sailor top and a sundress; MieMie 3D wears the same three in 3D; Mochi has overalls, a raincoat and a cozy look; Taro tries a bell collar or a scarf; Zhuzhu a tutu or a scarf; and Sample B comes in Mint and Midnight. Each character remembers what you picked.",
+          "zh": "在直播界面点「衣橱」就能换装，摄像头不用停。两个女孩角色（平面版和立体版都算）有连帽衫、水手服和小碎花裙；小熊有背带裤、雨衣和暖暖的毛线装；小猫可以戴铃铛项圈或围巾；小猪可以穿芭蕾纱裙或围巾；建模的立体人物有薄荷色和午夜色两套。每个角色都会记住你给它选的衣服。"
+        }
+      },
+      {
+        "date": "2026-10-24",
+        "title": {
+          "en": "Cat ears that read your face",
+          "zh": "会看你表情的猫耳朵"
+        },
+        "body": {
+          "en": "Turn on cat ears in the Wardrobe and they come alive: they perk up when you raise your brows, flatten back when you frown, droop when you look sad, flick when you blink and lag a little behind when you move your head. Works on MieMie, Mika, Mochi, MieMie 3D, Zhuzhu and Sample B.",
+          "zh": "在衣橱里打开猫耳朵，它们就活了：你一扬眉就竖起来，一皱眉就往后贴平，难过时耷拉下来，眨眼时抖一下，转头时还会慢半拍地跟上。除了火柴人和本来就是猫的小猫，每个角色都能戴。"
+        }
+      },
+      {
         "date": "2026-10-19",
         "title": {
           "en": "Coming next: a modelled 3D human",
