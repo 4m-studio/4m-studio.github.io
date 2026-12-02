@@ -80,6 +80,30 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/apps/keepfit/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/apps/keepfit/"/>
   </url>
+  <url><loc>https://4m-studio.github.io/apps/learnkorean/</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/apps/learnkorean/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/apps/learnkorean/"/>
+  </url>
+  <url><loc>https://4m-studio.github.io/zh/apps/learnkorean/</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/apps/learnkorean/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/apps/learnkorean/"/>
+  </url>
+  <url><loc>https://4m-studio.github.io/apps/learnenglish/</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/apps/learnenglish/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/apps/learnenglish/"/>
+  </url>
+  <url><loc>https://4m-studio.github.io/zh/apps/learnenglish/</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/apps/learnenglish/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/apps/learnenglish/"/>
+  </url>
+  <url><loc>https://4m-studio.github.io/apps/learncantonese/</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/apps/learncantonese/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/apps/learncantonese/"/>
+  </url>
+  <url><loc>https://4m-studio.github.io/zh/apps/learncantonese/</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/apps/learncantonese/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/apps/learncantonese/"/>
+  </url>
   <url><loc>https://4m-studio.github.io/apps/storyreel/transitions/</loc><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/apps/storyreel/transitions/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/apps/storyreel/transitions/"/>
@@ -175,5 +199,29 @@
   <url><loc>https://4m-studio.github.io/zh/privacy/keepfit.html</loc><priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/privacy/keepfit.html"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/privacy/keepfit.html"/>
+  </url>
+  <url><loc>https://4m-studio.github.io/privacy/learnkorean.html</loc><priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/privacy/learnkorean.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/privacy/learnkorean.html"/>
+  </url>
+  <url><loc>https://4m-studio.github.io/zh/privacy/learnkorean.html</loc><priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/privacy/learnkorean.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/privacy/learnkorean.html"/>
+  </url>
+  <url><loc>https://4m-studio.github.io/privacy/learnenglish.html</loc><priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/privacy/learnenglish.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/privacy/learnenglish.html"/>
+  </url>
+  <url><loc>https://4m-studio.github.io/zh/privacy/learnenglish.html</loc><priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/privacy/learnenglish.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/privacy/learnenglish.html"/>
+  </url>
+  <url><loc>https://4m-studio.github.io/privacy/learncantonese.html</loc><priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/privacy/learncantonese.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/privacy/learncantonese.html"/>
+  </url>
+  <url><loc>https://4m-studio.github.io/zh/privacy/learncantonese.html</loc><priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/privacy/learncantonese.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/privacy/learncantonese.html"/>
   </url>
 </urlset>

@@ -3287,5 +3287,802 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "learnkorean",
+    "name": {
+      "en": "LearnKorean",
+      "zh": "韩桥"
+    },
+    "icon": "icon-learnkorean.png",
+    "accent": "learnkorean",
+    "isNew": true,
+    "appStore": "",
+    "visual": "shots",
+    "category": {
+      "en": "Education",
+      "zh": "教育"
+    },
+    "tagline": {
+      "en": "Korean, through the Chinese you already know.",
+      "zh": "用你会的中文，搭桥学韩语。"
+    },
+    "headline": {
+      "en": "Half of Korean<br><span class=\"grad-text\">started as Chinese.</span>",
+      "zh": "一半韩语词，<br><span class=\"grad-text\">原本就是汉字。</span>"
+    },
+    "lede": {
+      "en": "LearnKorean teaches Korean from zero to Chinese speakers by building on what they already know. Hangul is explained through pinyin, Sino-Korean words come with the sound rules that turn 学 into 학, false friends like 기차 (汽车, which means train) are flagged, and grammar is compared with Chinese. Every word is read aloud by the iPhone's Korean voice.",
+      "zh": "韩桥从零开始教中文母语者学韩语，处处借用你已经会的东西：用拼音讲韩文字母，汉字词配上读音对应规律（学 → 학），기차（写作“汽车”，意思却是火车）这样的“假朋友”专门标出来，语法也和汉语对照着讲。每个词都能用 iPhone 的韩语语音读出来。"
+    },
+    "platform": {
+      "en": "iPhone · iPad · iOS 17",
+      "zh": "iPhone · iPad · iOS 17"
+    },
+    "requirements": {
+      "en": "iOS 17 or later, on iPhone or iPad. The interface is in Simplified Chinese. Words are read by the system Korean voice; download the enhanced voice for the most natural sound.",
+      "zh": "iOS 17 或更高版本，支持 iPhone 和 iPad。界面为简体中文。发音使用系统自带的韩语语音，下载增强版语音听起来更自然。"
+    },
+    "features": [
+      {
+        "emoji": "🔁",
+        "title": {
+          "en": "Review that sticks",
+          "zh": "复习记得牢"
+        },
+        "body": {
+          "en": "Everything you learn goes into spaced-repetition flashcards, with free practice and a list of every item you've learned.",
+          "zh": "学过的内容都会进入间隔重复的复习卡片，也可以随时自由练习，或翻看学过的全部内容。"
+        }
+      },
+      {
+        "emoji": "🔤",
+        "title": {
+          "en": "Build Hangul by hand",
+          "zh": "亲手拼出韩文"
+        },
+        "body": {
+          "en": "The full 40-letter chart with tips for Chinese speakers, a syllable builder (initial + vowel + final), and the seven sounds a final consonant can make.",
+          "zh": "40 个字母的完整字母表，附给中文母语者的发音要领；用初声、中声、终声拼出音节，再看收音的 7 种读法。"
+        }
+      },
+      {
+        "emoji": "🔒",
+        "title": {
+          "en": "Offline and private",
+          "zh": "离线，也更安心"
+        },
+        "body": {
+          "en": "No account and no network access. Your progress is stored only on your device.",
+          "zh": "无需账号，不联网。学习进度只保存在你的设备上。"
+        }
+      }
+    ],
+    "privacy": [
+      {
+        "en": "No account and no network access",
+        "zh": "无需账号，不联网"
+      },
+      {
+        "en": "Your progress is stored only on your device",
+        "zh": "学习进度只保存在你的设备上"
+      },
+      {
+        "en": "No ads, no analytics, no tracking",
+        "zh": "没有广告、统计或追踪"
+      }
+    ],
+    "news": [
+      {
+        "date": "2026-11-24",
+        "title": {
+          "en": "New: LearnKorean, Korean through Chinese",
+          "zh": "新 App：韩桥，借中文学韩语"
+        },
+        "body": {
+          "en": "Hangul through pinyin, Sino-Korean words through the characters you already read, and false friends flagged before they trip you up. 22 lessons, starting from zero.",
+          "zh": "用拼音学韩文字母，用你认识的汉字学汉字词，“假朋友”提前标出来。从零开始，共 22 课。"
+        }
+      }
+    ],
+    "theme": {
+      "mode": "light",
+      "bg": "#f3f5fb",
+      "bg2": "#e3e9f8",
+      "ink": "#0f1a33",
+      "colors": [
+        "#2e6ee6",
+        "#6f9bf2",
+        "#1b45a8"
+      ]
+    },
+    "shots": [
+      {
+        "src": "learnkorean/lesson.webp",
+        "alt": {
+          "en": "A new word in a LearnKorean lesson: 기차 (gicha), meaning 火车 (train), with its characters 汽车 flagged 意思不同 and a tip that the Chinese 汽车 is 자동차 in Korean",
+          "zh": "韩桥课程中的新词：기차（gicha），意思是“火车”；对应汉字“汽车”标着“意思不同”，并提示汉语的“汽车”韩语说 자동차"
+        },
+        "w": 600,
+        "h": 1304,
+        "island": false
+      },
+      {
+        "src": "learnkorean/home.webp",
+        "alt": {
+          "en": "LearnKorean's Learn tab: a 2-day streak, 12 of 20 XP today and 6 cards to review, a Continue card for the lesson 基本辅音, a card asking why Chinese speakers learn Korean faster, then the Hangul unit's seven lessons",
+          "zh": "韩桥“学习”页：连续 2 天、今日经验 12/20、待复习 6 张；“继续学习”卡片是“基本辅音”一课，下面是“为什么懂中文学韩语更快？”，再往下是韩文字母单元的七课"
+        },
+        "w": 600,
+        "h": 1304,
+        "island": false
+      },
+      {
+        "src": "learnkorean/hanja.webp",
+        "alt": {
+          "en": "LearnKorean's 汉字词 tab browsing by character: 日 → 일, 曜 → 요, 生 → 생, 国 → 국, 学 → 학, each with how many course words use it",
+          "zh": "韩桥“汉字词”页按汉字浏览：日 → 일、曜 → 요、生 → 생、国 → 국、学 → 학，并标出课程里有几个词用到它"
+        },
+        "w": 600,
+        "h": 1304,
+        "island": false
+      }
+    ],
+    "tour": [
+      {
+        "img": {
+          "src": "learnkorean/home.webp",
+          "alt": {
+            "en": "LearnKorean's Learn tab: a 2-day streak, 12 of 20 XP today and 6 cards to review, a Continue card for the lesson 基本辅音, a card asking why Chinese speakers learn Korean faster, then the Hangul unit's seven lessons",
+            "zh": "韩桥“学习”页：连续 2 天、今日经验 12/20、待复习 6 张；“继续学习”卡片是“基本辅音”一课，下面是“为什么懂中文学韩语更快？”，再往下是韩文字母单元的七课"
+          },
+          "w": 600,
+          "h": 1304,
+          "island": false
+        },
+        "step": {
+          "en": "Learn",
+          "zh": "学习"
+        },
+        "title": {
+          "en": "22 lessons in five units.",
+          "zh": "5 个单元，22 课。"
+        },
+        "body": {
+          "en": "Hangul, greetings, numbers, Sino-Korean words and grammar. Each lesson goes from short explanations to new words with audio, then a quiz that asks again whatever you missed.",
+          "zh": "韩文字母、问候语、数字、汉字词和语法。每一课先讲要点，再学新词、听发音，最后做练习，答错的题会在最后再问一遍。"
+        },
+        "points": [
+          {
+            "en": "Hangul through pinyin: ㅋ ≈ k, ㄲ ≈ a tense g",
+            "zh": "用拼音讲字母：ㅋ ≈ k，ㄲ ≈ 绷紧的 g"
+          },
+          {
+            "en": "Two number systems, and when to use each",
+            "zh": "两套数字，以及各自什么时候用"
+          },
+          {
+            "en": "Grammar next to Chinese: word order, particles, verb endings",
+            "zh": "语法和汉语对照：语序、助词、动词变位"
+          }
+        ]
+      },
+      {
+        "img": {
+          "src": "learnkorean/lesson.webp",
+          "alt": {
+            "en": "A new word in a LearnKorean lesson: 기차 (gicha), meaning 火车 (train), with its characters 汽车 flagged 意思不同 and a tip that the Chinese 汽车 is 자동차 in Korean",
+            "zh": "韩桥课程中的新词：기차（gicha），意思是“火车”；对应汉字“汽车”标着“意思不同”，并提示汉语的“汽车”韩语说 자동차"
+          },
+          "w": 600,
+          "h": 1304,
+          "island": false
+        },
+        "step": {
+          "en": "New words",
+          "zh": "新词"
+        },
+        "title": {
+          "en": "Spot the false friends.",
+          "zh": "认出“假朋友”。"
+        },
+        "body": {
+          "en": "Every Sino-Korean word shows its characters. When the meaning has drifted, like 기차 (汽车, which means train) or 애인 (爱人, a sweetheart rather than a spouse), it's flagged with a note.",
+          "zh": "每个汉字词都标出对应的汉字。意思变了的词，比如 기차（汽车，指的却是火车）、애인（爱人，指恋人而不是配偶），会专门标出来并附上说明。"
+        },
+        "points": [
+          {
+            "en": "Tap to hear it, or hear it slowly",
+            "zh": "点一下听发音，也可以慢速听"
+          },
+          {
+            "en": "Romanization you can switch off",
+            "zh": "罗马音可以关掉"
+          },
+          {
+            "en": "Missed questions come back at the end",
+            "zh": "答错的题最后再来一遍"
+          }
+        ]
+      },
+      {
+        "img": {
+          "src": "learnkorean/hanja.webp",
+          "alt": {
+            "en": "LearnKorean's 汉字词 tab browsing by character: 日 → 일, 曜 → 요, 生 → 생, 国 → 국, 学 → 학, each with how many course words use it",
+            "zh": "韩桥“汉字词”页按汉字浏览：日 → 일、曜 → 요、生 → 생、国 → 국、学 → 학，并标出课程里有几个词用到它"
+          },
+          "w": 600,
+          "h": 1304,
+          "island": false
+        },
+        "step": {
+          "en": "Sino-Korean",
+          "zh": "汉字词"
+        },
+        "title": {
+          "en": "From 学 to 학.",
+          "zh": "从“学”到“학”。"
+        },
+        "body": {
+          "en": "Browse every Sino-Korean word in the course by word or by character, 学 → 학 → 학생, 학교, 대학교, with a guide to why the sounds line up: -m/-p/-t/-k endings, f → ㅂ and the initial-sound rule.",
+          "zh": "按词语或按汉字浏览课程里的所有汉字词：学 → 학 → 학생、학교、대학교……还有一份读音对应规律：-m/-p/-t/-k 韵尾、f → ㅂ，以及头音法则。"
+        },
+        "points": [
+          {
+            "en": "Search by character, Korean or meaning",
+            "zh": "按汉字、韩文或意思搜索"
+          },
+          {
+            "en": "Show only the words whose meaning changed",
+            "zh": "可以只看意思不同的词"
+          },
+          {
+            "en": "Compared with Cantonese where that helps",
+            "zh": "必要时拿粤语读音来对照"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "learnenglish",
+    "name": {
+      "en": "LearnEnglish",
+      "zh": "开口"
+    },
+    "icon": "icon-learnenglish.png",
+    "accent": "learnenglish",
+    "isNew": true,
+    "appStore": "",
+    "visual": "shots",
+    "category": {
+      "en": "Education",
+      "zh": "教育"
+    },
+    "tagline": {
+      "en": "Survival English for Mom and Dad's trip to the U.S.",
+      "zh": "爸妈去美国，出门就能开口。"
+    },
+    "headline": {
+      "en": "Big text, a clear voice.<br><span class=\"grad-text\">Ready for the trip.</span>",
+      "zh": "字大，声音清楚，<br><span class=\"grad-text\">出门不发愁。</span>"
+    },
+    "lede": {
+      "en": "LearnEnglish teaches the English that Chinese-speaking parents need on a trip from China to the U.S.: 334 phrases in nine situations, from the restroom to immigration. Each phrase has the English, a Chinese pronunciation hint, the meaning and a tip, and is read aloud at normal or slow speed. The interface is in Chinese, the text is big, and it plays even with the phone on silent.",
+      "zh": "开口教爸妈从中国去美国路上用得到的英语：从上厕所到入境检查，九个场景共 334 句。每句都有英文、中文谐音、意思和小贴士，可以正常速度或慢速朗读。界面是中文，字大，手机静音时也照样出声。"
+    },
+    "platform": {
+      "en": "iPhone · iPad · iOS 16",
+      "zh": "iPhone · iPad · iOS 16"
+    },
+    "requirements": {
+      "en": "iOS 16 or later, on iPhone or iPad. The interface is in Simplified Chinese. Lessons and read-aloud work offline; 跟我读 (repeat after me) uses Apple's speech recognition.",
+      "zh": "iOS 16 或更高版本，支持 iPhone 和 iPad。界面为简体中文。课程和朗读离线可用；“跟我读”使用 Apple 的语音识别。"
+    },
+    "features": [
+      {
+        "emoji": "🎧",
+        "title": {
+          "en": "Listen while doing chores",
+          "zh": "边做家务边听"
+        },
+        "body": {
+          "en": "Continuous play reads a whole situation, Chinese first, then the English twice, the second time slowly.",
+          "zh": "连续播放把一个场景从头读到尾：先读中文，再读两遍英文，第二遍放慢。"
+        }
+      },
+      {
+        "emoji": "🗣️",
+        "title": {
+          "en": "Repeat after me",
+          "zh": "跟我读"
+        },
+        "body": {
+          "en": "Say the sentence and each word you got right turns green. Quizzes too: hear English and pick the meaning, or see Chinese and pick the English.",
+          "zh": "跟着说一遍，说对的词会变成绿色。还有练习题：听英语选意思，看中文选英语。"
+        }
+      },
+      {
+        "emoji": "👓",
+        "title": {
+          "en": "Made for older eyes",
+          "zh": "照顾老花眼"
+        },
+        "body": {
+          "en": "Big text by default in four sizes, buttons at least 50 points tall, no swipe-only gestures, and sound even when the phone is on silent.",
+          "zh": "默认大字号，可在四档之间调整；按钮都不小于 50 点，没有只能靠滑动完成的操作，手机静音也照样出声。"
+        }
+      }
+    ],
+    "privacy": [
+      {
+        "en": "No account, no ads, no tracking",
+        "zh": "无需账号，没有广告和追踪"
+      },
+      {
+        "en": "The help card stays only on the phone",
+        "zh": "求助卡信息只保存在手机上"
+      },
+      {
+        "en": "Repeat after me uses Apple's speech recognition",
+        "zh": "“跟我读”使用 Apple 的语音识别"
+      }
+    ],
+    "news": [
+      {
+        "date": "2026-11-24",
+        "title": {
+          "en": "New: LearnEnglish, survival English for parents",
+          "zh": "新 App：开口，爸妈出行英语"
+        },
+        "body": {
+          "en": "334 phrases for a trip to the U.S. in big text and a clear voice, a card to hand to strangers, and a help card in case they get lost.",
+          "zh": "去美国用得上的 334 句英语，字大，声音清楚；有递给别人看的大字卡，万一走散还有求助卡。"
+        }
+      }
+    ],
+    "theme": {
+      "mode": "light",
+      "bg": "#fdf6ef",
+      "bg2": "#f8e7d6",
+      "ink": "#2a1a0e",
+      "colors": [
+        "#f0762e",
+        "#ffa24a",
+        "#c95a14"
+      ]
+    },
+    "shots": [
+      {
+        "src": "learnenglish/phrases.webp",
+        "alt": {
+          "en": "LearnEnglish's flying section: “Can I have some hot water?” with a Chinese pronunciation hint, the meaning, a tip about iced water on U.S. flights and play, slow and show buttons; then the immigration officer's question “What is the purpose of your visit?” with answers to tap",
+          "zh": "开口“坐飞机”部分：“Can I have some hot water?”，附中文谐音、意思，以及美国航班默认给冰水的提醒，还有播放、慢速、给人看按钮；下面是入境官会问的“What is the purpose of your visit?”和可以点播的回答"
+        },
+        "w": 600,
+        "h": 1304,
+        "island": false
+      },
+      {
+        "src": "learnenglish/home.webp",
+        "alt": {
+          "en": "LearnEnglish's Learn tab in big text: a welcome card explaining the play, slow, save and show buttons, then situations: Quick Questions (40 phrases), Restroom (33), Flying to the U.S. (90) and Getting Around (34)",
+          "zh": "开口“学习”页（大字）：欢迎卡片说明播放、慢速、收藏、给人看四个按钮，下面是场景：快速问答（40 句）、上厕所（33 句）、坐飞机（90 句）、出行问路（34 句）"
+        },
+        "w": 600,
+        "h": 1304,
+        "island": false
+      },
+      {
+        "src": "learnenglish/help.webp",
+        "alt": {
+          "en": "LearnEnglish's help card for a fictional traveller: PLEASE HELP ME, I don't speak English, I speak Mandarin, my name, please call my son and the phone number, with buttons to read it aloud and call",
+          "zh": "开口的求助卡（虚构示例）：PLEASE HELP ME，我不会说英语、我说普通话、我的名字、请打电话给我儿子及号码，下面有朗读和拨号按钮"
+        },
+        "w": 600,
+        "h": 1304,
+        "island": false
+      }
+    ],
+    "tour": [
+      {
+        "img": {
+          "src": "learnenglish/home.webp",
+          "alt": {
+            "en": "LearnEnglish's Learn tab in big text: a welcome card explaining the play, slow, save and show buttons, then situations: Quick Questions (40 phrases), Restroom (33), Flying to the U.S. (90) and Getting Around (34)",
+            "zh": "开口“学习”页（大字）：欢迎卡片说明播放、慢速、收藏、给人看四个按钮，下面是场景：快速问答（40 句）、上厕所（33 句）、坐飞机（90 句）、出行问路（34 句）"
+          },
+          "w": 600,
+          "h": 1304,
+          "island": false
+        },
+        "step": {
+          "en": "Learn",
+          "zh": "学习"
+        },
+        "title": {
+          "en": "Nine situations, 334 phrases.",
+          "zh": "九个场景，334 句。"
+        },
+        "body": {
+          "en": "Quick questions, the restroom, flying to the U.S., getting around, the hotel, eating out, shopping, health and emergencies, and small talk. Search in Chinese or English: 厕所, 护照, water.",
+          "zh": "快速问答、上厕所、坐飞机、出行问路、住酒店、吃饭点餐、购物、看病急救、日常聊天。中文英文都能搜：厕所、护照、water。"
+        },
+        "points": [
+          {
+            "en": "Things to say, things you'll hear, and signs to read",
+            "zh": "“我要说”“我会听到”“看标志”三类句子"
+          },
+          {
+            "en": "Save the ones you need to Favorites",
+            "zh": "常用的句子收藏起来"
+          },
+          {
+            "en": "Pronunciation hints you can turn off",
+            "zh": "谐音提示可以关掉"
+          }
+        ]
+      },
+      {
+        "img": {
+          "src": "learnenglish/phrases.webp",
+          "alt": {
+            "en": "LearnEnglish's flying section: “Can I have some hot water?” with a Chinese pronunciation hint, the meaning, a tip about iced water on U.S. flights and play, slow and show buttons; then the immigration officer's question “What is the purpose of your visit?” with answers to tap",
+            "zh": "开口“坐飞机”部分：“Can I have some hot water?”，附中文谐音、意思，以及美国航班默认给冰水的提醒，还有播放、慢速、给人看按钮；下面是入境官会问的“What is the purpose of your visit?”和可以点播的回答"
+          },
+          "w": 600,
+          "h": 1304,
+          "island": false
+        },
+        "step": {
+          "en": "Flying",
+          "zh": "坐飞机"
+        },
+        "title": {
+          "en": "Ready for what the officer asks.",
+          "zh": "听得懂，答得上。"
+        },
+        "body": {
+          "en": "The flight and immigration sections focus on what crew and officers will say, with short answers to tap and hear: Visiting my son. Three months. No, nothing. Plus the tips that matter, like asking for hot water on the plane.",
+          "zh": "坐飞机和入境部分重点教机组和边检人员会说什么，并准备好简短的回答，点一下就能听：Visiting my son. Three months. No, nothing. 还有实用提醒，比如在飞机上想喝热水要说 hot water。"
+        },
+        "points": [
+          {
+            "en": "Check-in, security, boarding, immigration, customs, connections, baggage",
+            "zh": "值机、安检、登机、入境、海关、转机、取行李"
+          },
+          {
+            "en": "Why you re-check bags at the first U.S. airport",
+            "zh": "为什么在美国第一个落地的机场要重新托运行李"
+          },
+          {
+            "en": "Every answer can be played aloud",
+            "zh": "每个回答都能播放"
+          }
+        ]
+      },
+      {
+        "img": {
+          "src": "learnenglish/show.webp",
+          "alt": {
+            "en": "LearnEnglish's show card: “Can I have some hot water?” filling the screen in large English, with the Chinese below and buttons to read it aloud",
+            "zh": "开口的“给人看”大字卡：“Can I have some hot water?”以超大英文铺满屏幕，下面是中文，还有朗读按钮"
+          },
+          "w": 600,
+          "h": 1304,
+          "island": false
+        },
+        "step": {
+          "en": "Show",
+          "zh": "给人看"
+        },
+        "title": {
+          "en": "Hand the phone over.",
+          "zh": "把手机递过去。"
+        },
+        "body": {
+          "en": "Tap 给人看 and the phrase fills the screen in big English for the other person to read, or let the phone say it for you. The screen stays on while it's showing.",
+          "zh": "点“给人看”，这句话就以超大英文铺满屏幕，让对方直接看；也可以让手机读给对方听。展示时屏幕不会自动熄灭。"
+        },
+        "points": [
+          {
+            "en": "Read aloud at normal or slow speed",
+            "zh": "正常速度或慢速朗读"
+          }
+        ]
+      },
+      {
+        "img": {
+          "src": "learnenglish/help.webp",
+          "alt": {
+            "en": "LearnEnglish's help card for a fictional traveller: PLEASE HELP ME, I don't speak English, I speak Mandarin, my name, please call my son and the phone number, with buttons to read it aloud and call",
+            "zh": "开口的求助卡（虚构示例）：PLEASE HELP ME，我不会说英语、我说普通话、我的名字、请打电话给我儿子及号码，下面有朗读和拨号按钮"
+          },
+          "w": 600,
+          "h": 1304,
+          "island": false
+        },
+        "step": {
+          "en": "Help card",
+          "zh": "求助卡"
+        },
+        "title": {
+          "en": "In case they get lost.",
+          "zh": "万一走散了。"
+        },
+        "body": {
+          "en": "Fill in a name, an emergency contact, the U.S. address and any health notes. The help card shows them in big English with the Chinese underneath, reads them aloud, and calls the family member in one tap.",
+          "zh": "填好姓名、紧急联系人、在美国的住址和健康情况。求助卡会用大号英文显示，下面附中文，可以读给对方听，也能一键打电话给家人。"
+        },
+        "points": [
+          {
+            "en": "Stored only on the phone",
+            "zh": "只保存在这台手机上"
+          },
+          {
+            "en": "The screen stays on while it's showing",
+            "zh": "展示时屏幕常亮"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "learncantonese",
+    "name": {
+      "en": "LearnCantonese",
+      "zh": "粤通"
+    },
+    "icon": "icon-learncantonese.png",
+    "accent": "learncantonese",
+    "isNew": true,
+    "appStore": "",
+    "visual": "shots",
+    "category": {
+      "en": "Education",
+      "zh": "教育"
+    },
+    "tagline": {
+      "en": "Cantonese for Mandarin speakers.",
+      "zh": "给普通话母语者的粤语课。"
+    },
+    "headline": {
+      "en": "You speak Mandarin.<br><span class=\"grad-text\">Now speak Cantonese.</span>",
+      "zh": "会说普通话，<br><span class=\"grad-text\">再学会粤语。</span>"
+    },
+    "lede": {
+      "en": "LearnCantonese is made for native Mandarin speakers who work in English. Every word shows its Jyutping, coloured by tone, next to the Mandarin you'd say and the English meaning, with a note on how the two differ. Six units take you from the six tones to greetings, questions, the English-mixed Cantonese of the office, and ordering food and getting around.",
+      "zh": "粤通专为以普通话为母语、平时用英语工作的人设计。每个词都标出按声调上色的粤拼，旁边是对应的普通话说法和英文意思，再附一句两者有什么不同。六个单元，从六个声调讲到打招呼、提问、夹着英文的办公室粤语，以及点餐和搭车。"
+    },
+    "platform": {
+      "en": "iPhone · iOS 17",
+      "zh": "iPhone · iOS 17"
+    },
+    "requirements": {
+      "en": "iOS 17 or later, on iPhone. The interface is in English; words in traditional or simplified characters. Words are read by the system Cantonese (Hong Kong) voice; speaking practice needs Cantonese dictation on the iPhone.",
+      "zh": "iOS 17 或更高版本，iPhone。界面为英文，词语可选繁体或简体。发音使用系统自带的粤语（香港）语音；口语练习需要 iPhone 支持粤语听写。"
+    },
+    "features": [
+      {
+        "emoji": "🎙️",
+        "title": {
+          "en": "Say it and get feedback",
+          "zh": "开口说，马上有反馈"
+        },
+        "body": {
+          "en": "Speaking practice listens through Apple's Cantonese speech recognition and scores how close you came.",
+          "zh": "口语练习用 Apple 的粤语语音识别听你说，并给出接近程度的评分。"
+        }
+      },
+      {
+        "emoji": "🔁",
+        "title": {
+          "en": "Review that sticks",
+          "zh": "复习记得牢"
+        },
+        "body": {
+          "en": "Words you finish come back on a spaced-repetition schedule: see the meaning and say it in Cantonese, or see the Cantonese and recall the meaning.",
+          "zh": "学完的词会按间隔重复安排复习：看意思说粤语，或看粤语想意思。"
+        }
+      },
+      {
+        "emoji": "💬",
+        "title": {
+          "en": "A phrasebook to hand",
+          "zh": "随手可查的常用语"
+        },
+        "body": {
+          "en": "Phrases by topic, each with Jyutping, Mandarin and English, ready to play aloud.",
+          "zh": "常用语按话题分类，每句都有粤拼、普通话和英文，可以直接播放。"
+        }
+      }
+    ],
+    "privacy": [
+      {
+        "en": "No account and no server",
+        "zh": "无需账号，没有服务器"
+      },
+      {
+        "en": "Your progress stays on your iPhone",
+        "zh": "学习进度只保存在你的 iPhone 上"
+      },
+      {
+        "en": "Speaking practice is recognized on the iPhone where it can be",
+        "zh": "设备支持时，口语练习在 iPhone 本机识别"
+      }
+    ],
+    "news": [
+      {
+        "date": "2026-12-01",
+        "title": {
+          "en": "New: LearnCantonese, for Mandarin speakers",
+          "zh": "新 App：粤通，给普通话母语者的粤语课"
+        },
+        "body": {
+          "en": "Jyutping coloured by tone, every word next to its Mandarin, a tone trainer, and the English-mixed Cantonese of Hong Kong offices.",
+          "zh": "按声调上色的粤拼，每个词都对照普通话，还有声调训练，以及香港办公室里中英夹杂的粤语。"
+        }
+      }
+    ],
+    "theme": {
+      "mode": "light",
+      "bg": "#fbf3f2",
+      "bg2": "#f5e0de",
+      "ink": "#2b0f0f",
+      "colors": [
+        "#d92d2d",
+        "#ff6a52",
+        "#a90f1d"
+      ]
+    },
+    "shots": [
+      {
+        "src": "learncantonese/word.webp",
+        "alt": {
+          "en": "A LearnCantonese word card: 唔該, marked Cantonese only, with Jyutping m4 goi1 coloured by tone, Listen and Slow buttons, the Mandarin 謝謝；勞駕 with pinyin, the English, and a note on when to use it",
+          "zh": "粤通词卡：“唔該”，标为“粤语独有”；按声调上色的粤拼 m4 goi1，正常和慢速朗读按钮，对应的普通话“谢谢；劳驾”和拼音、英文，以及什么时候用的说明"
+        },
+        "w": 600,
+        "h": 1304,
+        "island": false
+      },
+      {
+        "src": "learncantonese/today.webp",
+        "alt": {
+          "en": "LearnCantonese's Today screen, titled 早晨: a 5-day streak, 37 words learned and 9 due, then cards to review 9 cards, start the lesson Hello, thanks, sorry, and a two-minute tone warm-up",
+          "zh": "粤通首页，标题“早晨！”：连续 5 天、已学 37 个词、9 个待复习；下面是复习 9 张卡片、开始第 3 单元第一课（问候、道谢、道歉），以及两分钟声调热身"
+        },
+        "w": 600,
+        "h": 1304,
+        "island": false
+      },
+      {
+        "src": "learncantonese/tones.webp",
+        "alt": {
+          "en": "LearnCantonese's six-tone chart: 詩 史 試 時 市 事, all si, each with its tone number, pitch contour and how it maps from Mandarin",
+          "zh": "粤通六声调表：詩、史、試、時、市、事，粤拼都是 si，每个都有声调编号、音高走向，以及普通话声调通常对应哪一个"
+        },
+        "w": 600,
+        "h": 1304,
+        "island": false
+      }
+    ],
+    "tour": [
+      {
+        "img": {
+          "src": "learncantonese/today.webp",
+          "alt": {
+            "en": "LearnCantonese's Today screen, titled 早晨: a 5-day streak, 37 words learned and 9 due, then cards to review 9 cards, start the lesson Hello, thanks, sorry, and a two-minute tone warm-up",
+            "zh": "粤通首页，标题“早晨！”：连续 5 天、已学 37 个词、9 个待复习；下面是复习 9 张卡片、开始第 3 单元第一课（问候、道谢、道歉），以及两分钟声调热身"
+          },
+          "w": 600,
+          "h": 1304,
+          "island": false
+        },
+        "step": {
+          "en": "Today",
+          "zh": "今天"
+        },
+        "title": {
+          "en": "Pick up where you left off.",
+          "zh": "从上次停下的地方继续。"
+        },
+        "body": {
+          "en": "Your streak, the words you've learned and what's due. Review in one tap, start the next lesson, or warm up with two minutes of tone practice.",
+          "zh": "连续天数、学过的词和待复习数量一目了然。一点就开始复习、继续下一课，或者做两分钟声调热身。"
+        },
+        "points": [
+          {
+            "en": "Six units, 109 words and phrases",
+            "zh": "六个单元，109 个词和短语"
+          },
+          {
+            "en": "Dialogues to play line by line or all at once",
+            "zh": "对话可以逐句播放，也可以整段播放"
+          },
+          {
+            "en": "Traditional or simplified characters",
+            "zh": "繁体、简体任选"
+          }
+        ]
+      },
+      {
+        "img": {
+          "src": "learncantonese/word.webp",
+          "alt": {
+            "en": "A LearnCantonese word card: 唔該, marked Cantonese only, with Jyutping m4 goi1 coloured by tone, Listen and Slow buttons, the Mandarin 謝謝；勞駕 with pinyin, the English, and a note on when to use it",
+            "zh": "粤通词卡：“唔該”，标为“粤语独有”；按声调上色的粤拼 m4 goi1，正常和慢速朗读按钮，对应的普通话“谢谢；劳驾”和拼音、英文，以及什么时候用的说明"
+          },
+          "w": 600,
+          "h": 1304,
+          "island": false
+        },
+        "step": {
+          "en": "Learn",
+          "zh": "学习"
+        },
+        "title": {
+          "en": "Cantonese next to the Mandarin you know.",
+          "zh": "粤语，就摆在你会的普通话旁边。"
+        },
+        "body": {
+          "en": "Each word is marked same as Mandarin, new meaning, Cantonese only or code-mix, with Jyutping coloured by tone, the Mandarin and pinyin, the English, and a one-line note.",
+          "zh": "每个词都标明是“和普通话一样”“意思不同”“粤语独有”还是“中英夹杂”，并配上按声调上色的粤拼、普通话和拼音、英文，以及一句说明。"
+        },
+        "points": [
+          {
+            "en": "Listen, or slow it down",
+            "zh": "正常速度听，也可以放慢"
+          },
+          {
+            "en": "Hear the Mandarin too, to compare",
+            "zh": "也能听普通话，方便对比"
+          },
+          {
+            "en": "A short quiz after every lesson",
+            "zh": "每课学完有小测验"
+          }
+        ]
+      },
+      {
+        "img": {
+          "src": "learncantonese/tones.webp",
+          "alt": {
+            "en": "LearnCantonese's six-tone chart: 詩 史 試 時 市 事, all si, each with its tone number, pitch contour and how it maps from Mandarin",
+            "zh": "粤通六声调表：詩、史、試、時、市、事，粤拼都是 si，每个都有声调编号、音高走向，以及普通话声调通常对应哪一个"
+          },
+          "w": 600,
+          "h": 1304,
+          "island": false
+        },
+        "step": {
+          "en": "Practice",
+          "zh": "练习"
+        },
+        "title": {
+          "en": "One syllable, six tones.",
+          "zh": "一个音节，六个声调。"
+        },
+        "body": {
+          "en": "詩 史 試 時 市 事 are all si. The tone chart shows each contour and which Mandarin tone usually maps to it. The Tone Trainer plays a syllable for you to pick its tone, and the Sound Lab teaches the patterns that let you guess a Cantonese reading from the pinyin.",
+          "zh": "詩、史、試、時、市、事，粤拼都是 si。声调表画出每个声调的走向，以及通常对应普通话的哪个声调。声调训练播放一个音节让你选声调，发音规律练习教你从拼音推出粤语读音。"
+        },
+        "points": [
+          {
+            "en": "Checked tones: -p, -t and -k said short",
+            "zh": "入声：-p、-t、-k 结尾读得短促"
+          },
+          {
+            "en": "j, q, x often become g, k, h: 家 gaa1, 九 gau2",
+            "zh": "j、q、x 常常对应 g、k、h：家 gaa1、九 gau2"
+          },
+          {
+            "en": "Speaking practice with a score",
+            "zh": "口语练习，给出评分"
+          }
+        ]
+      }
+    ]
   }
 ]
