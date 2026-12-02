@@ -235,6 +235,10 @@
       "en": "What we've been<br><span class=\"grad-text\">shipping lately.</span>",
       "zh": "我们最近<br><span class=\"grad-text\">在忙些什么。</span>"
     },
+    "updates_more": {
+      "en": "Show all {n} updates",
+      "zh": "查看全部 {n} 条动态"
+    },
     "read_more": {
       "en": "Read more",
       "zh": "查看详情"

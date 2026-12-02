@@ -599,13 +599,20 @@ def home(lang):
              for i, a in enumerate(APPS)
              for j, n in enumerate(a["news"] if isinstance(a["news"], list) else [a["news"]])}
     posts_src.sort(key=lambda an: order[id(an[1])], reverse=True)
+    # The newest POSTS_SHOWN are on the page; main.js folds the rest behind a "Show all" button (without JS, all show).
+    POSTS_SHOWN = 9
     posts = "".join(f'''
-      <article class="post reveal" style="--d: {0.05 * (i % 3):.2f}s">
+      <article class="post reveal{" post--more" if i >= POSTS_SHOWN else ""}" style="--d: {0.05 * (i % 3):.2f}s">
         <div class="post__meta"><span class="chip">{esc(NM(a, lang))}</span><span>{month(n["date"], lang)}</span></div>
         <h3>{esc(L(n["title"], lang))}</h3>
         <p>{esc(L(n["body"], lang))}</p>
         <a class="link-arrow" href="{href(lang, path, lang, n.get("link") or "apps/" + a["slug"] + "/")}">{T("read_more", lang)} {ARROW}</a>
       </article>''' for i, (a, n) in enumerate(posts_src))
+
+    posts_more = (f'''
+    <div class="posts__more" hidden>
+      <button class="btn btn--ghost" type="button" data-posts-more aria-controls="posts">{T("updates_more", lang, n=len(posts_src))}</button>
+    </div>''' if len(posts_src) > POSTS_SHOWN else "")
 
     marquee_items = SITE["marquee"][lang]
     marquee = "".join(f'<span class="marquee__item">{esc(m)}</span>' for m in marquee_items * 2)
@@ -678,8 +685,8 @@ def home(lang):
       <p class="eyebrow">{T("updates_eyebrow", lang)}</p>
       <h2>{T("updates_title", lang)}</h2>
     </div>
-    <div class="posts">{posts}
-    </div>
+    <div class="posts" id="posts">{posts}
+    </div>{posts_more}
   </div>
 </section>
 

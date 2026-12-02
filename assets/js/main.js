@@ -56,6 +56,25 @@
     });
   }
 
+  /* ---------- Updates: older posts fold behind "Show all" ----------
+     build.py marks every post after the newest few .post--more and adds a
+     hidden button; without JS nothing is folded. Runs before the reveals so
+     folded posts are already settled when they're opened. */
+  var postsMore = document.querySelector('[data-posts-more]');
+  var postsGrid = document.getElementById('posts');
+  if (postsMore && postsGrid) {
+    postsGrid.classList.add('is-folded');
+    postsMore.setAttribute('aria-expanded', 'false');
+    postsMore.parentNode.hidden = false;
+    postsMore.addEventListener('click', function () {
+      postsGrid.classList.remove('is-folded');
+      postsMore.setAttribute('aria-expanded', 'true');
+      postsMore.parentNode.hidden = true;
+      var first = postsGrid.querySelector('.post--more a');
+      if (first) first.focus({ preventScroll: true });
+    });
+  }
+
   /* ---------- Scroll reveal ---------- */
   var revealables = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
 

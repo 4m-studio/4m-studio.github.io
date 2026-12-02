@@ -609,6 +609,9 @@ p { margin: 0 0 1em; color: var(--text-2); }
 .post h3 { font-size: 19px; margin-bottom: 8px; }
 .post p { font-size: 14.5px; margin: 0; }
 .post .link-arrow { margin-top: auto; padding-top: 18px; font-size: 14px; }
+.posts.is-folded .post--more { display: none; }
+.posts__more { display: flex; justify-content: center; margin-top: 32px; }
+.posts__more[hidden] { display: none; }
 
 /* ---------- 12. Contact ---------- */
 .contact {

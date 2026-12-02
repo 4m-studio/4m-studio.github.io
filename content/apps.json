@@ -85,6 +85,28 @@
     ],
     "news": [
       {
+        "date": "2026-11-17",
+        "title": {
+          "en": "Idle motion: your character breathes between moves",
+          "zh": "待机动作：不动的时候，角色也在呼吸"
+        },
+        "body": {
+          "en": "When your character isn't copying you, it no longer stands frozen: it breathes, shifts its weight, settles, and its arms trail a little behind its body. It works for every character, 2D and 3D, and a new Idle motion slider in Settings goes from Still to Lively.",
+          "zh": "角色不在跟着你动的时候，不再一动不动：它会呼吸、换重心、慢慢站稳，手臂也会比身体慢半拍地跟着晃。平面和立体角色都有这个效果；设置里新加了一个滑块，可以从完全静止一直调到很活泼。"
+        }
+      },
+      {
+        "date": "2026-10-25",
+        "title": {
+          "en": "Zoom in on your character",
+          "zh": "把角色放大看"
+        },
+        "body": {
+          "en": "In Live, pinch to zoom and drag with two fingers to frame your character, or double-tap to jump to 2x and back. Characters stay sharp up close, and each one remembers its own framing.",
+          "zh": "在直播界面，双指捏合可以放大，双指拖动可以调整位置，轻点两下就在 2 倍和原始大小之间切换。角色放大后依然清晰，每个角色还会记住各自的取景。"
+        }
+      },
+      {
         "date": "2026-10-24",
         "title": {
           "en": "New: a wardrobe for every character",
@@ -501,6 +523,17 @@
       }
     ],
     "news": [
+      {
+        "date": "2026-11-17",
+        "title": {
+          "en": "StoryReel: map transitions that travel with you",
+          "zh": "旅迹：带你一路走过去的地图转场"
+        },
+        "body": {
+          "en": "Between stops, the camera now lifts off, travels and settles on the next place in one smooth shot. A plane, car, bus, train, subway, ferry, walker or cyclist makes the trip, following the real roads when you drive, ride the bus, walk or cycle, each with its own sound, from a passing jet to a bike bell. Set how long each leg takes; the exported video matches the preview frame for frame.",
+          "zh": "在两站之间，镜头会一气呵成地升起、飞过去，再稳稳落到下一站。路上有飞机、汽车、公交、火车、地铁、渡轮，或是步行、骑车的小人陪你走完这一段；开车、坐公交、步行和骑行时还会沿着真实的道路走。每种交通工具都有自己的声音，从掠过的喷气机到自行车铃。每一段的时长可以自己调，导出的视频和预览一帧不差。"
+        }
+      },
       {
         "date": "2026-10-15",
         "link": "apps/storyreel/transitions/",
@@ -1071,17 +1104,41 @@
         "zh": "无需账号，无广告，无统计 SDK"
       }
     ],
-    "news": {
-      "date": "2026-06",
-      "title": {
-        "en": "On-device summaries land in MeetLog",
-        "zh": "会记 支持本地会议总结"
+    "news": [
+      {
+        "date": "2026-11-20",
+        "title": {
+          "en": "MeetLog: copy a transcript, paste it anywhere",
+          "zh": "会记：拷贝转写，贴到哪儿都行"
+        },
+        "body": {
+          "en": "Copy or share a whole transcript as plain text, with the meeting's title, type, date and length on top, ready for Notes, a message or an AI assistant. You can also copy just a selection or a single line, and translations come along when they're showing. Logged a meeting at the wrong time? You can now change its date and time.",
+          "zh": "现在可以把整份转写拷贝或共享成纯文本，开头带上会议标题、类型、日期和时长，直接贴进备忘录、聊天或 AI 助手。也可以只拷贝选中的部分或某一句；正在显示译文时，译文也会一起带上。会议时间记错了？现在也能修改它的日期和时间。"
+        }
       },
-      "body": {
-        "en": "Decisions, action items and open questions now come from a model running entirely on your iPhone.",
-        "zh": "决定、待办和未解决问题，现在全部由在你 iPhone 本地运行的模型生成。"
+      {
+        "date": "2026-08-15",
+        "title": {
+          "en": "MeetLog: bring in recordings from anywhere",
+          "zh": "会记：从任何地方导入录音"
+        },
+        "body": {
+          "en": "Share an audio file to MeetLog from another app, or pick one in Files: a Voice Memos recording, a Zoom download, a file from a colleague. Check its date, and it's transcribed and summarised like any other meeting. A recording that covered two meetings can be split in two, and several recordings of one conversation can be merged back into one.",
+          "zh": "从其他 App 共享音频到会记，或者在“文件”里选一个：语音备忘录的录音、Zoom 下载的文件、同事发来的录音都可以。确认日期后，它就会像普通会议一样转写和总结。一段录音里其实是两场会？可以一分为二；同一场对话录成了好几段，也可以合并回一份。"
+        }
+      },
+      {
+        "date": "2026-06",
+        "title": {
+          "en": "On-device summaries land in MeetLog",
+          "zh": "会记 支持本地会议总结"
+        },
+        "body": {
+          "en": "Decisions, action items and open questions now come from a model running entirely on your iPhone.",
+          "zh": "决定、待办和未解决问题，现在全部由在你 iPhone 本地运行的模型生成。"
+        }
       }
-    },
+    ],
     "theme": {
       "mode": "light",
       "bg": "#faf6f1",
@@ -2238,17 +2295,41 @@
         "zh": "没有账号、没有统计分析、不调用 AI 服务"
       }
     ],
-    "news": {
-      "date": "2026-09",
-      "title": {
-        "en": "CardPick: which card should I use?",
-        "zh": "选卡：这笔该刷哪张卡？"
+    "news": [
+      {
+        "date": "2026-10-25",
+        "title": {
+          "en": "CardPick: purchase promos, as reminders",
+          "zh": "选卡：按消费次数返现的优惠，会提醒你"
+        },
+        "body": {
+          "en": "Offers like “$5 after 3 Uber purchases” now show as a reminder under the pick on every search for that merchant, even when another card wins. CardPick can't count your purchases, so it never adds the bonus to an estimate or lets it change the pick.",
+          "zh": "像“用 Uber 消费 3 次返 5 美元”这样的优惠，现在每次搜索这个商家时都会在推荐下方提醒你，哪怕最划算的是另一张卡。选卡没法统计你消费了几次，所以不会把这笔返现算进预估收益，也不会因此改变推荐。"
+        }
       },
-      "body": {
-        "en": "Type what you're buying and CardPick picks the card in your wallet that earns the most — right on your iPhone.",
-        "zh": "输入你要买什么，选卡就从你的钱包里挑出回报最高的那张卡——就在你的 iPhone 上。"
+      {
+        "date": "2026-10-01",
+        "title": {
+          "en": "CardPick: never miss a bonus you have to activate",
+          "zh": "选卡：需要激活的奖励，不再错过"
+        },
+        "body": {
+          "en": "When a rotating 5% category or another bonus still needs activating, CardPick reminds you right under its pick on every search it covers. Your last search, your frequent searches and your recent ones are now one tap away under the search box.",
+          "zh": "轮换的 5% 类别或其他需要手动激活的奖励，只要还没激活，每次相关的搜索都会在推荐下方提醒你。搜索框下方还能一键找到上一次搜索、常用搜索和最近搜索。"
+        }
+      },
+      {
+        "date": "2026-09",
+        "title": {
+          "en": "CardPick: which card should I use?",
+          "zh": "选卡：这笔该刷哪张卡？"
+        },
+        "body": {
+          "en": "Type what you're buying and CardPick picks the card in your wallet that earns the most — right on your iPhone.",
+          "zh": "输入你要买什么，选卡就从你的钱包里挑出回报最高的那张卡——就在你的 iPhone 上。"
+        }
       }
-    },
+    ],
     "shots": [
       {
         "src": "cardpick/benefits.webp",
@@ -2515,17 +2596,41 @@
         "zh": "没有账号、没有统计分析、没有广告"
       }
     ],
-    "news": {
-      "date": "2026-10-04",
-      "title": {
-        "en": "Meet LingoPal, a translator for Mom and Dad",
-        "zh": "随译来了：给爸妈的翻译"
+    "news": [
+      {
+        "date": "2026-11-24",
+        "title": {
+          "en": "LingoPal: save the whole conversation",
+          "zh": "随译：整段对话都能存下来"
+        },
+        "body": {
+          "en": "Tap Export at the top to save a conversation as a text file, each sentence with its translation followed by the full original and the full translation, to Files, AirDrop, Notes, Messages or Mail. Earlier sentences now stay above the subtitles in smaller text so you can scroll back, and Latest jumps you back to now.",
+          "zh": "点顶部的“导出”，就能把整段对话存成文本文件：先是每句原文配译文，再附上完整的原文和译文，可以存到“文件”，或通过隔空投送、备忘录、信息、邮件发出去。之前说过的话现在会以小字留在字幕上方，可以往回翻；点“最新”就回到当前。"
+        }
       },
-      "body": {
-        "en": "Two big buttons, large text and a voice that reads it out — Chinese ↔ English, translated entirely on the iPhone.",
-        "zh": "两个大按钮、大字译文，还能读出来——中英互译，全部在 iPhone 上完成。"
+      {
+        "date": "2026-10-07",
+        "title": {
+          "en": "LingoPal: translation that keeps up as you talk",
+          "zh": "随译：边说边翻译"
+        },
+        "body": {
+          "en": "Each sentence is translated as soon as you finish it, and both cards show the latest two sentences large, like subtitles. Talk for up to five minutes at a time. Setup is now one button that gets everything ready for offline use.",
+          "zh": "每说完一句就马上翻译，原文和译文两张卡片像字幕一样，用大字显示最新的两句。一次最多可以说五分钟。设置也简化成了一个按钮，点一下就把离线使用需要的一切准备好。"
+        }
+      },
+      {
+        "date": "2026-10-04",
+        "title": {
+          "en": "Meet LingoPal, a translator for Mom and Dad",
+          "zh": "随译来了：给爸妈的翻译"
+        },
+        "body": {
+          "en": "Two big buttons, large text and a voice that reads it out — Chinese ↔ English, translated entirely on the iPhone.",
+          "zh": "两个大按钮、大字译文，还能读出来——中英互译，全部在 iPhone 上完成。"
+        }
       }
-    },
+    ],
     "theme": {
       "mode": "light",
       "bg": "#fbf3f8",
@@ -2815,6 +2920,61 @@
     ],
     "news": [
       {
+        "date": "2026-11-12",
+        "title": {
+          "en": "KeepFit: a sleep score for every night",
+          "zh": "轻记：每晚都有睡眠评分"
+        },
+        "body": {
+          "en": "Each night now gets a score from 0 to 100, from the same three things Apple weighs, with the same weights: how long you slept (50 points), how steady your bedtime was (30) and how much of the night you were awake (20). Apple doesn't share its own Sleep Score with other apps, so KeepFit works out its own. It shows on the Sleep tile and in the sleep details, and Trends averages it over any range.",
+          "zh": "每晚的睡眠都会得到一个 0 到 100 的评分，看的是和 Apple 一样的三项、用的也是一样的权重：睡了多久（50 分）、入睡时间是否规律（30 分）、夜里醒着多久（20 分）。Apple 的睡眠评分不对其他 App 开放，所以轻记自己来算。评分显示在睡眠卡片和睡眠详情里，趋势页还能看任意时间段的平均分。"
+        }
+      },
+      {
+        "date": "2026-11-12",
+        "title": {
+          "en": "KeepFit: pick a look, and your own home tab",
+          "zh": "轻记：换个风格，首页由你定"
+        },
+        "body": {
+          "en": "Settings → Appearance has three view styles: Standard, which follows your iPhone's light or dark mode, plus Scientific and Cyberpunk, which are always dark. Long-press a tab in the bottom bar and drag it to reorder; whichever tab comes first opens when you launch the app.",
+          "zh": "设置 → 外观里有三种显示风格：“标准”跟随 iPhone 的浅色或深色模式，“科技”和“赛博朋克”则始终是深色。长按底部栏的任意标签并拖动就能调整顺序，排在第一个的页面就是打开 App 时的首页。"
+        }
+      },
+      {
+        "date": "2026-11-04",
+        "title": {
+          "en": "KeepFit: what to eat? Ideas from your own meals",
+          "zh": "轻记：吃什么？按你的口味推荐"
+        },
+        "body": {
+          "en": "At breakfast, lunch and dinner time, Today asks what you'd like to eat, until that meal is logged. Tap it for three ideas drawn from what you usually eat: a favourite, a twist on one, and something new, each with calories and macros that fit what's left of your day. Choose cook, eat out or takeaway, add a craving, and log the one you pick in one tap. It uses your own AI key and sends only a short text summary, never photos.",
+          "zh": "到了早餐、午餐、晚餐时间，今天页会问你想吃点什么，这一餐记下后就不再打扰。点开会得到三个按你的口味推荐的选择：一道常吃的、一道换个花样的、一道没试过的，每个都标出热量和营养素，也照顾到你今天还剩多少热量。可以选自己做、出去吃或外卖，也可以写下想吃什么，选中后一点就能记下。推荐用的是你自己的 AI 密钥，发出去的只是一小段文字摘要，不含照片。"
+        }
+      },
+      {
+        "date": "2026-11-04",
+        "title": {
+          "en": "KeepFit: one camera for meals, workouts and moments",
+          "zh": "轻记：一个相机，记下餐食、运动和日常"
+        },
+        "body": {
+          "en": "The camera now has its own tab in the middle of the bottom bar. After each shot, KeepFit works out on your iPhone whether it's a meal, a workout or a moment (no AI key needed) and opens the right editor. Moments are new: a photo and a note for anything else in your day. Photos from your library land on the day they were taken, and the Journal's Photos view can show just meals, workouts or moments.",
+          "zh": "相机现在有了自己的标签，就在底部栏正中间。每拍一张，轻记会直接在 iPhone 上判断这是餐食、运动还是日常（不需要 AI 密钥），并打开对应的编辑页。“日常”是新加的：一张照片配一段文字，记下一天里的其他时刻。从相册选的照片会自动归到拍摄那天；日志的照片视图也可以只看餐食、运动或日常。"
+        }
+      },
+      {
+        "date": "2026-10-25",
+        "title": {
+          "en": "KeepFit: more photos per meal, and meals you share",
+          "zh": "轻记：一餐多拍几张，一起吃的只记你那份"
+        },
+        "body": {
+          "en": "A meal can now hold up to six photos, and AI reads up to four of them at once. Crop and rotate right in the editor, and save your shots to Photos. Sharing a dish? When AI sees a meal was shared, it logs just your share, and Settings → Your data can split meals you logged before.",
+          "zh": "现在一餐最多可以放六张照片，AI 一次能看其中四张。可以直接在编辑页里裁剪、旋转，也能把照片存到相册。和别人一起吃？AI 看出这一餐是几个人分着吃的，就只记你那一份；以前记下的这类餐食，也可以在设置 → 我的数据里拆分。"
+        }
+      },
+      {
         "date": "2026-10-21",
         "title": {
           "en": "KeepFit Journal: every day on one card",
@@ -2834,6 +2994,17 @@
         "body": {
           "en": "Switch to Photos and every meal you've snapped falls into a two-column waterfall, each photo at its own shape with its name, calories and day. Search finds a dish weeks back; tap one to open it. Prefer rows? The List view is still there.",
           "zh": "切换到“照片”，你拍过的每一餐排成两列瀑布流，每张照片保持原本的比例，配上名称、热量和日期。搜索能翻到几周前的某道菜，点一下就能打开。更喜欢一行一行看？“列表”视图依然在。"
+        }
+      },
+      {
+        "date": "2026-10-21",
+        "title": {
+          "en": "KeepFit now speaks Chinese",
+          "zh": "轻记有了简体中文版"
+        },
+        "body": {
+          "en": "KeepFit is now fully translated into Simplified Chinese, with a language setting right in the app, so you can switch without changing your iPhone's language.",
+          "zh": "轻记的界面已经全部翻译成简体中文。App 里就能切换语言，不用改 iPhone 的系统语言。"
         }
       },
       {
