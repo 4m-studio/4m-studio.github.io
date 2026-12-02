@@ -35,7 +35,7 @@
   --lingopal:      linear-gradient(135deg, #ff9fd9 0%, #ec5fc0 50%, #b5209a 100%);
   --keepfit:       linear-gradient(135deg, #ffb39f 0%, #ff7a68 50%, #e5484d 100%);
   --learnkorean:   linear-gradient(135deg, #a9c4ff 0%, #6f9bf2 50%, #3a6ee8 100%);
-  --learnenglish:  linear-gradient(135deg, #ffc27a 0%, #ff9248 50%, #f0762e 100%);
+  --learnenglish:  linear-gradient(135deg, #cdee93 0%, #9cda4a 50%, #4caf3a 100%);
   --learncantonese: linear-gradient(135deg, #ffa08a 0%, #ff6a52 50%, #e3342c 100%);
 
   /* Geometry */
@@ -1381,7 +1381,7 @@ main { overflow-x: clip; }
 .app-theme--light { --lingopal: linear-gradient(135deg, #ec5fc0 0%, #c02a98 50%, #8e1580 100%); }
 .app-theme--light { --keepfit: linear-gradient(135deg, #ff7a68 0%, #ec5a47 50%, #c23a3f 100%); }
 .app-theme--light { --learnkorean: linear-gradient(135deg, #4f86ee 0%, #2e6ee6 50%, #1b45a8 100%); }
-.app-theme--light { --learnenglish: linear-gradient(135deg, #ff9248 0%, #f0762e 50%, #c95a14 100%); }
+.app-theme--light { --learnenglish: linear-gradient(135deg, #6cbf3c 0%, #3f9a2e 50%, #2a7420 100%); }
 .app-theme--light { --learncantonese: linear-gradient(135deg, #ff6a52 0%, #d92d2d 50%, #a90f1d 100%); }
 
 /* ---------- Hero carousel: autoplay, scrolling tab strip, phone layout (Sep 29) ---------- */

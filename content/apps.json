@@ -3644,13 +3644,13 @@
     ],
     "theme": {
       "mode": "light",
-      "bg": "#fdf6ef",
-      "bg2": "#f8e7d6",
-      "ink": "#2a1a0e",
+      "bg": "#f4f9ee",
+      "bg2": "#e2efd5",
+      "ink": "#13240f",
       "colors": [
-        "#f0762e",
-        "#ffa24a",
-        "#c95a14"
+        "#3f9a2e",
+        "#8fd14f",
+        "#2a7420"
       ]
     },
     "shots": [
