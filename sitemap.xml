@@ -104,6 +104,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/apps/learncantonese/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/apps/learncantonese/"/>
   </url>
+  <url><loc>https://4m-studio.github.io/apps/learnjapanese/</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/apps/learnjapanese/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/apps/learnjapanese/"/>
+  </url>
+  <url><loc>https://4m-studio.github.io/zh/apps/learnjapanese/</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/apps/learnjapanese/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/apps/learnjapanese/"/>
+  </url>
   <url><loc>https://4m-studio.github.io/apps/storyreel/transitions/</loc><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/apps/storyreel/transitions/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/apps/storyreel/transitions/"/>
@@ -223,5 +231,13 @@
   <url><loc>https://4m-studio.github.io/zh/privacy/learncantonese.html</loc><priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/privacy/learncantonese.html"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/privacy/learncantonese.html"/>
+  </url>
+  <url><loc>https://4m-studio.github.io/privacy/learnjapanese.html</loc><priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/privacy/learnjapanese.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/privacy/learnjapanese.html"/>
+  </url>
+  <url><loc>https://4m-studio.github.io/zh/privacy/learnjapanese.html</loc><priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://4m-studio.github.io/privacy/learnjapanese.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://4m-studio.github.io/zh/privacy/learnjapanese.html"/>
   </url>
 </urlset>

@@ -524,6 +524,17 @@
     ],
     "news": [
       {
+        "date": "2026-12-06",
+        "title": {
+          "en": "StoryReel: works on the plane",
+          "zh": "旅迹：飞机上也能用"
+        },
+        "body": {
+          "en": "No signal? StoryReel now names your photos' places from what it has already looked up and skips the rest instead of waiting, then fills in the missing places as soon as you're back online.",
+          "zh": "没有信号？旅迹会先用已经查过的地点给照片命名，暂时跳过没查到的，不再一直等待；一恢复联网，就自动把缺的地点补上。"
+        }
+      },
+      {
         "date": "2026-11-17",
         "title": {
           "en": "StoryReel: map transitions that travel with you",
@@ -1410,16 +1421,16 @@
       "zh": "给桥鹊<br><span class=\"grad-text\">一个温暖的小窝。</span>"
     },
     "lede": {
-      "en": "QQNest is a little companion game built around Qiao Que (桥鹊), a fox-eared voice-room host. Pat him, feed him treats, play two mini-games to bring gifts home, and watch your bond grow from “First meeting” to “A special giraffe” — fully offline, with no account and no purchases.",
-      "zh": "鹊巢是一款围绕语音厅主播「桥鹊」打造的轻量陪伴养成小游戏。摸摸他、给他投喂零食、玩两款小游戏把礼物带回小窝，看着亲密度从「初次见面」一路升到「特别的长颈鹿」——完全离线，无需账号，没有付费。"
+      "en": "QQNest is a little companion game built around Qiao Que (桥鹊), a fox-eared voice-room host. Pat him, feed him treats, play two mini-games to bring gifts home, and watch your bond grow from “First meeting” to “A special giraffe”. A music corner plays about 400 of his live covers. No account and no purchases.",
+      "zh": "鹊巢是一款围绕语音厅主播「桥鹊」打造的轻量陪伴养成小游戏。摸摸他、给他投喂零食、玩两款小游戏把礼物带回小窝，看着亲密度从「初次见面」一路升到「特别的长颈鹿」。音乐角里还有他约 400 首直播翻唱。无需账号，没有付费。"
     },
     "platform": {
       "en": "iPhone · iOS 16",
       "zh": "iPhone · iOS 16"
     },
     "requirements": {
-      "en": "iOS 16 or later. Works fully offline. The game's interface is in Simplified Chinese.",
-      "zh": "iOS 16 或更高版本，完全离线可玩。游戏界面为简体中文。"
+      "en": "iOS 16 or later. The game works offline; the music corner plays through Bilibili and needs an internet connection. The game's interface is in Simplified Chinese.",
+      "zh": "iOS 16 或更高版本。游戏离线可玩；音乐角通过 B 站播放，需要联网。游戏界面为简体中文。"
     },
     "features": [
       {
@@ -1445,21 +1456,21 @@
         }
       },
       {
-        "emoji": "📴",
+        "emoji": "🎵",
         "title": {
-          "en": "Offline, no purchases",
-          "zh": "离线、无付费"
+          "en": "Qiao Que's songs",
+          "zh": "桥鹊的歌"
         },
         "body": {
-          "en": "No account, no network, no ads, no in-app purchases. Your progress lives on your iPhone.",
-          "zh": "无账号、不联网、无广告、无内购，游戏进度只保存在你的 iPhone 上。"
+          "en": "About 400 of his live covers: play them all or shuffle, search by title, pinyin or date, heart and rate songs, and keep listening in the background.",
+          "zh": "约 400 首他的直播翻唱：可以全部播放或随机播放，按歌名、拼音或日期搜索，给歌点爱心、打分，退到后台也能接着听。"
         }
       }
     ],
     "privacy": [
       {
-        "en": "Fully offline — the game makes no network requests",
-        "zh": "完全离线，游戏不发起任何网络请求"
+        "en": "The game works offline; only the music corner goes online, to Bilibili's player",
+        "zh": "游戏离线可玩；只有音乐角会联网，使用 B 站的播放器"
       },
       {
         "en": "Progress is stored only on your iPhone",
@@ -1470,17 +1481,30 @@
         "zh": "无需账号，无广告，无内购"
       }
     ],
-    "news": {
-      "date": "2026-09",
-      "title": {
-        "en": "Qiao Que moves into his nest",
-        "zh": "桥鹊搬进小窝啦"
+    "news": [
+      {
+        "date": "2026-12-06",
+        "title": {
+          "en": "QQNest: Qiao Que's songs",
+          "zh": "鹊巢：桥鹊的歌"
+        },
+        "body": {
+          "en": "A music corner in the nest with about 400 of Qiao Que's live covers, newest first. Search by title, pinyin, date or tag, heart and rate your favourites, sort by most played, and keep listening with the screen off.",
+          "zh": "小窝里多了一个音乐角，收录了桥鹊约 400 首直播翻唱，最新的排在前面。可以按歌名、拼音、日期或标签搜索，给喜欢的歌点爱心、打分，按“最常听”排序，锁屏后也能接着听。"
+        }
       },
-      "body": {
-        "en": "New hand-drawn layered art, eight moods — and you can visit his nest right here on the site.",
-        "zh": "全新分层手绘立绘、八种情绪——现在还能直接在网站上去他的小窝坐坐。"
+      {
+        "date": "2026-09",
+        "title": {
+          "en": "Qiao Que moves into his nest",
+          "zh": "桥鹊搬进小窝啦"
+        },
+        "body": {
+          "en": "New hand-drawn layered art, eight moods — and you can visit his nest right here on the site.",
+          "zh": "全新分层手绘立绘、八种情绪——现在还能直接在网站上去他的小窝坐坐。"
+        }
       }
-    },
+    ],
     "theme": {
       "colors": [
         "#5e8fd6",
@@ -2920,6 +2944,28 @@
     ],
     "news": [
       {
+        "date": "2026-12-07",
+        "title": {
+          "en": "KeepFit: Trends opens instantly",
+          "zh": "轻记：趋势页秒开"
+        },
+        "body": {
+          "en": "Trends now opens right away even with years of history, charts scroll smoothly, and the bottom tabs answer every tap.",
+          "zh": "即使有好几年的记录，趋势页现在也能马上打开，图表滑动流畅，底部标签每次点都有反应。"
+        }
+      },
+      {
+        "date": "2026-12-03",
+        "title": {
+          "en": "KeepFit: a health report for your doctor",
+          "zh": "轻记：给医生看的健康报告"
+        },
+        "body": {
+          "en": "Make a PDF to bring to your doctor, dietitian, trainer, physical therapist or sleep specialist. Pick who it's for and the period, and KeepFit chooses the sections: weight and body composition, resting heart rate, nutrition, workouts and strength, sleep and more. Add what you'd like to discuss, then print, mail or save it. It's made on your iPhone and nothing is uploaded.",
+          "zh": "生成一份 PDF，带给医生、营养师、教练、康复师或睡眠专科医生看。选好给谁看、看多长时间，轻记会自动挑选要放的内容：体重和身体成分、静息心率、饮食、运动和力量训练、睡眠等。还可以写下想讨论的问题，然后打印、发邮件或保存。报告在 iPhone 上生成，不会上传任何数据。"
+        }
+      },
+      {
         "date": "2026-11-12",
         "title": {
           "en": "KeepFit: a sleep score for every night",
@@ -3844,24 +3890,24 @@
       "zh": "教育"
     },
     "tagline": {
-      "en": "Cantonese for Mandarin speakers.",
-      "zh": "给普通话母语者的粤语课。"
+      "en": "Cantonese, through Mandarin or English.",
+      "zh": "借普通话或英语，学会粤语。"
     },
     "headline": {
       "en": "You speak Mandarin.<br><span class=\"grad-text\">Now speak Cantonese.</span>",
       "zh": "会说普通话，<br><span class=\"grad-text\">再学会粤语。</span>"
     },
     "lede": {
-      "en": "LearnCantonese is made for native Mandarin speakers who work in English. Every word shows its Jyutping, coloured by tone, next to the Mandarin you'd say and the English meaning, with a note on how the two differ. Six units take you from the six tones to greetings, questions, the English-mixed Cantonese of the office, and ordering food and getting around.",
-      "zh": "粤通专为以普通话为母语、平时用英语工作的人设计。每个词都标出按声调上色的粤拼，旁边是对应的普通话说法和英文意思，再附一句两者有什么不同。六个单元，从六个声调讲到打招呼、提问、夹着英文的办公室粤语，以及点餐和搭车。"
+      "en": "LearnCantonese teaches Cantonese through Mandarin or through English; you pick the path when you start. On the Mandarin path every word sits next to the Mandarin you'd say, with Chinese explanations and a note on how the two differ. On the English path, cards lead with Jyutping and English. Jyutping is coloured by tone throughout, and six units take you from the six tones to greetings, questions, the English-mixed Cantonese of the office, and ordering food and getting around.",
+      "zh": "粤通可以借普通话学，也可以借英语学，开始时选一条路径即可。走普通话路径，每个词都摆在你会说的普通话旁边，用中文讲解，并说明两者的不同；走英语路径，卡片以粤拼和英文为主。粤拼始终按声调上色。六个单元，从六个声调讲到打招呼、提问、夹着英文的办公室粤语，以及点餐和搭车。"
     },
     "platform": {
-      "en": "iPhone · iOS 17",
-      "zh": "iPhone · iOS 17"
+      "en": "iPhone · iPad · iOS 17",
+      "zh": "iPhone · iPad · iOS 17"
     },
     "requirements": {
-      "en": "iOS 17 or later, on iPhone. The interface is in English; words in traditional or simplified characters. Words are read by the system Cantonese (Hong Kong) voice; speaking practice needs Cantonese dictation on the iPhone.",
-      "zh": "iOS 17 或更高版本，iPhone。界面为英文，词语可选繁体或简体。发音使用系统自带的粤语（香港）语音；口语练习需要 iPhone 支持粤语听写。"
+      "en": "iOS 17 or later, on iPhone or iPad. Learn through Mandarin (Chinese interface) or English (English interface); words in traditional or simplified characters. Words are read by the system Cantonese (Hong Kong) voice; speaking practice needs Cantonese dictation on the device.",
+      "zh": "iOS 17 或更高版本，支持 iPhone 和 iPad。可选择借普通话（中文界面）或英语（英文界面）学习，词语可选繁体或简体。发音使用系统自带的粤语（香港）语音；口语练习需要设备支持粤语听写。"
     },
     "features": [
       {
@@ -3904,15 +3950,26 @@
         "zh": "无需账号，没有服务器"
       },
       {
-        "en": "Your progress stays on your iPhone",
-        "zh": "学习进度只保存在你的 iPhone 上"
+        "en": "Your progress stays on your device or in your own iCloud",
+        "zh": "学习进度只保存在你的设备或你自己的 iCloud 里"
       },
       {
-        "en": "Speaking practice is recognized on the iPhone where it can be",
-        "zh": "设备支持时，口语练习在 iPhone 本机识别"
+        "en": "Speaking practice is recognized on the device where it can be",
+        "zh": "设备支持时，口语练习在本机识别"
       }
     ],
     "news": [
+      {
+        "date": "2026-12-06",
+        "title": {
+          "en": "LearnCantonese: through Mandarin or English, and on iPad",
+          "zh": "粤通：借普通话或英语学，iPad 也能用"
+        },
+        "body": {
+          "en": "Pick your path when you start: through Mandarin, with Chinese explanations, every word compared with Mandarin and a Sound Lab for guessing readings from pinyin; or through English, with cards that lead with Jyutping and English. The app now runs on iPad too.",
+          "zh": "开始时选择学习路径：借普通话学，用中文讲解，每个词都和普通话对照，还有教你从拼音推出粤语读音的发音规律练习；或者借英语学，卡片以粤拼和英文为主。现在也能在 iPad 上用了。"
+        }
+      },
       {
         "date": "2026-12-01",
         "title": {
@@ -4080,6 +4137,293 @@
           {
             "en": "Speaking practice with a score",
             "zh": "口语练习，给出评分"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "learnjapanese",
+    "name": {
+      "en": "LearnJapanese",
+      "zh": "樱语"
+    },
+    "icon": "icon-learnjapanese.png",
+    "accent": "learnjapanese",
+    "isNew": true,
+    "appStore": "",
+    "visual": "shots",
+    "category": {
+      "en": "Education",
+      "zh": "教育"
+    },
+    "tagline": {
+      "en": "Japanese for Chinese speakers, from kana to N1.",
+      "zh": "给中文母语者的日语课，从五十音到 N1。"
+    },
+    "headline": {
+      "en": "Every kana started<br><span class=\"grad-text\">as a Chinese character.</span>",
+      "zh": "每个假名，<br><span class=\"grad-text\">都来自一个汉字。</span>"
+    },
+    "lede": {
+      "en": "LearnJapanese teaches Japanese to Chinese speakers by starting from what they already read. Each kana shows the character it came from. A kanji bridge explains how on'yomi follows Mandarin, how Japanese forms differ from simplified and traditional ones, and which words are false friends, like 手紙: a letter, not toilet paper. Grammar is compared with Chinese, a placement test finds your level, and practice runs from the basics to JLPT N1.",
+      "zh": "樱语从中文母语者已经认识的东西讲起：每个假名都标出它来自哪个汉字；汉字桥梁讲音读怎样对应普通话、日本字形和简体繁体有什么不同、哪些词“长得一样意思不同”，比如 手紙 是信而不是手纸。语法和汉语对照着讲，水平测试帮你找准起点，练习从入门一直到 JLPT N1。"
+    },
+    "platform": {
+      "en": "iPhone · iPad · iOS 17",
+      "zh": "iPhone · iPad · iOS 17"
+    },
+    "requirements": {
+      "en": "iOS 17 or later, on iPhone or iPad. The interface is in Simplified Chinese. Words are read by the system Japanese voice. Turning your own notes into lessons uses Apple Intelligence where available, or an AI service you choose with your own API key.",
+      "zh": "iOS 17 或更高版本，支持 iPhone 和 iPad。界面为简体中文。发音使用系统自带的日语语音。把自己的笔记做成课程时，可使用设备上的 Apple 智能，或你用自己的 API 密钥选择的 AI 服务。"
+    },
+    "features": [
+      {
+        "emoji": "🎯",
+        "title": {
+          "en": "A test that finds your level",
+          "zh": "测出你的水平"
+        },
+        "body": {
+          "en": "Kana, words and kanji, and starter grammar, then a JLPT ladder from N5 to N1. Whatever you pass is marked learned, so you start where you are.",
+          "zh": "先测平假名、片假名、词汇与汉字、入门语法，再从 N5 一路测到 N1。测试通过的内容直接记为已学，从你真正的水平开始。"
+        }
+      },
+      {
+        "emoji": "📚",
+        "title": {
+          "en": "Your class notes become lessons",
+          "zh": "课堂笔记变成课程"
+        },
+        "body": {
+          "en": "Upload a PDF, Markdown or text file, or paste notes. Each becomes a lesson with a summary, words, grammar, practice and a test, and the app estimates your JLPT level from everything you've studied.",
+          "zh": "上传 PDF、Markdown 或文本文件，或直接粘贴笔记，每份都会变成一节课：总结、单词、语法、练习和测试；应用还会根据你学过的全部内容估算你的 JLPT 水平。"
+        }
+      },
+      {
+        "emoji": "👨‍👩‍👧",
+        "title": {
+          "en": "One device, the whole family",
+          "zh": "一台设备，全家一起学"
+        },
+        "body": {
+          "en": "Several learners can share one device, each with their own progress, review schedule, placement result and settings.",
+          "zh": "几个人可以共用一台设备，每个人都有自己的学习进度、复习安排、水平测试结果和设置。"
+        }
+      }
+    ],
+    "privacy": [
+      {
+        "en": "No account; your progress stays on the device",
+        "zh": "无需账号，学习进度只保存在设备上"
+      },
+      {
+        "en": "Notes go to an AI service only if you pick one, with your own key",
+        "zh": "只有你选择 AI 服务时，资料才会发给它，用你自己的密钥"
+      },
+      {
+        "en": "Speaking practice is recognized on the device where supported",
+        "zh": "设备支持时，口语练习在本机识别"
+      }
+    ],
+    "news": [
+      {
+        "date": "2026-12-06",
+        "title": {
+          "en": "New: LearnJapanese, Japanese through Chinese",
+          "zh": "新 App：樱语，借中文学日语"
+        },
+        "body": {
+          "en": "Kana with the characters they came from, a kanji bridge for Chinese speakers, a placement test up to JLPT N1, and your own class notes turned into lessons.",
+          "zh": "假名配上它们的汉字字源，给中文母语者的汉字桥梁，一直测到 JLPT N1 的水平测试，还能把你自己的课堂笔记做成课程。"
+        }
+      }
+    ],
+    "theme": {
+      "mode": "light",
+      "bg": "#fdf4f7",
+      "bg2": "#f8e2ea",
+      "ink": "#2b1420",
+      "colors": [
+        "#d9578d",
+        "#ff9fc3",
+        "#a8325f"
+      ]
+    },
+    "shots": [
+      {
+        "src": "learnjapanese/kana.webp",
+        "alt": {
+          "en": "LearnJapanese's page for the kana ね: it came from the character 祢, its katakana ネ, a pronunciation tip for Chinese speakers and how not to confuse it with わ and れ",
+          "zh": "樱语假名详情页“ね”：由汉字“祢”演变而来，对应片假名“ネ”，附给中文母语者的发音要点，以及和 わ、れ 的区分方法"
+        },
+        "w": 600,
+        "h": 1304,
+        "island": false
+      },
+      {
+        "src": "learnjapanese/home.webp",
+        "alt": {
+          "en": "LearnJapanese's Learn tab, titled こんばんは: 18 of 30 XP today, a 4-day streak, 12 items to review, then the five-step path: hiragana passed, katakana recommended next, kanji bridge, basic words, starter grammar",
+          "zh": "樱语“学习”页，标题“こんばんは！”：今日 18/30 XP、连续学习 4 天、12 个内容待复习；下面是五步学习路线：平假名测试通过，推荐下一步是片假名，然后是汉字桥梁、基础词汇、入门语法"
+        },
+        "w": 600,
+        "h": 1304,
+        "island": false
+      },
+      {
+        "src": "learnjapanese/ff.webp",
+        "alt": {
+          "en": "LearnJapanese's false friends: 手紙 means a letter, not toilet paper; 勉強 means studying; 大丈夫 means it's fine; 新聞 is a newspaper",
+          "zh": "樱语的同形异义词：手紙 是信而不是手纸，勉強 是学习，大丈夫 是没关系，新聞 是报纸"
+        },
+        "w": 600,
+        "h": 1304,
+        "island": false
+      }
+    ],
+    "tour": [
+      {
+        "img": {
+          "src": "learnjapanese/home.webp",
+          "alt": {
+            "en": "LearnJapanese's Learn tab, titled こんばんは: 18 of 30 XP today, a 4-day streak, 12 items to review, then the five-step path: hiragana passed, katakana recommended next, kanji bridge, basic words, starter grammar",
+            "zh": "樱语“学习”页，标题“こんばんは！”：今日 18/30 XP、连续学习 4 天、12 个内容待复习；下面是五步学习路线：平假名测试通过，推荐下一步是片假名，然后是汉字桥梁、基础词汇、入门语法"
+          },
+          "w": 600,
+          "h": 1304,
+          "island": false
+        },
+        "step": {
+          "en": "Learn",
+          "zh": "学习"
+        },
+        "title": {
+          "en": "Five steps, then the JLPT.",
+          "zh": "五步入门，再向 JLPT 进发。"
+        },
+        "body": {
+          "en": "Beginners follow hiragana, katakana, the kanji bridge, basic words and starter grammar. Past that, Home switches to today's listening and speaking practice from your latest lessons and a JLPT path from N5 to N1.",
+          "zh": "初学者按平假名、片假名、汉字桥梁、基础词汇、入门语法五步走。过了入门阶段，首页会换成用最近几课做的今日听力和口语练习，以及从 N5 到 N1 的 JLPT 路线。"
+        },
+        "points": [
+          {
+            "en": "Daily XP goal, streak and spaced review",
+            "zh": "每日经验目标、连续天数和间隔复习"
+          },
+          {
+            "en": "A placement test that skips what you know",
+            "zh": "水平测试，跳过已经会的内容"
+          },
+          {
+            "en": "JLPT N5–N1 mock questions with Chinese explanations",
+            "zh": "JLPT N5–N1 模拟题，附中文解析"
+          }
+        ]
+      },
+      {
+        "img": {
+          "src": "learnjapanese/kana.webp",
+          "alt": {
+            "en": "LearnJapanese's page for the kana ね: it came from the character 祢, its katakana ネ, a pronunciation tip for Chinese speakers and how not to confuse it with わ and れ",
+            "zh": "樱语假名详情页“ね”：由汉字“祢”演变而来，对应片假名“ネ”，附给中文母语者的发音要点，以及和 わ、れ 的区分方法"
+          },
+          "w": 600,
+          "h": 1304,
+          "island": false
+        },
+        "step": {
+          "en": "Kana",
+          "zh": "五十音"
+        },
+        "title": {
+          "en": "Every kana has a story.",
+          "zh": "每个假名都有来历。"
+        },
+        "body": {
+          "en": "Hiragana and katakana charts where each kana shows the character it came from, like ね from 祢, with pronunciation tips written for Chinese speakers, shapes that are easy to mix up, example words, and tracing practice.",
+          "zh": "平假名和片假名表里，每个假名都标出它来自哪个汉字，比如 ね 来自“祢”；还有写给中文母语者的发音要点、容易看错的字形、例词，以及描红练习。"
+        },
+        "points": [
+          {
+            "en": "Basic, voiced and combined kana",
+            "zh": "清音、浊音・半浊音和拗音"
+          },
+          {
+            "en": "Tap a row to drill just that row",
+            "zh": "点行名可以单独练这一行"
+          },
+          {
+            "en": "Trace each kana on a guide grid",
+            "zh": "在米字格里描红"
+          }
+        ]
+      },
+      {
+        "img": {
+          "src": "learnjapanese/ff.webp",
+          "alt": {
+            "en": "LearnJapanese's false friends: 手紙 means a letter, not toilet paper; 勉強 means studying; 大丈夫 means it's fine; 新聞 is a newspaper",
+            "zh": "樱语的同形异义词：手紙 是信而不是手纸，勉強 是学习，大丈夫 是没关系，新聞 是报纸"
+          },
+          "w": 600,
+          "h": 1304,
+          "island": false
+        },
+        "step": {
+          "en": "Kanji bridge",
+          "zh": "汉字桥梁"
+        },
+        "title": {
+          "en": "Same characters, different meaning.",
+          "zh": "同样的字，不同的意思。"
+        },
+        "body": {
+          "en": "Your Chinese is the biggest head start. The kanji bridge covers on'yomi and kun'yomi, ten rules for guessing on'yomi from Mandarin, 56 kanji in Japanese, simplified and traditional forms, and 39 false friends: 手紙 is a letter, 勉強 means studying.",
+          "zh": "你的中文是学日语最大的优势。汉字桥梁讲音读和训读、从普通话推测音读的 10 条规律、56 个汉字的日本字形与简体繁体对照，以及 39 个同形异义词：手紙 是信，勉強 是学习。"
+        },
+        "points": [
+          {
+            "en": "Quizzes where the Chinese meaning is the trap",
+            "zh": "测验里，中文意思就是陷阱选项"
+          },
+          {
+            "en": "Characters Japan made itself, too",
+            "zh": "也收录日本自造的国字"
+          }
+        ]
+      },
+      {
+        "img": {
+          "src": "learnjapanese/speak.webp",
+          "alt": {
+            "en": "LearnJapanese's speaking practice: shadowing 日本語を勉強しています, scored 94 with what the iPhone heard, and a microphone button",
+            "zh": "樱语口语练习：跟读“日本語を勉強しています。”，得分 94，并显示手机听到的内容，下方是麦克风按钮"
+          },
+          "w": 600,
+          "h": 1304,
+          "island": false
+        },
+        "step": {
+          "en": "Speaking",
+          "zh": "口语"
+        },
+        "title": {
+          "en": "Say it, see your score.",
+          "zh": "说出来，马上打分。"
+        },
+        "body": {
+          "en": "Shadow a model sentence, or see the Chinese and say the Japanese. Speech is recognized on the device where supported and scored against the written and kana forms, and good answers count toward your review schedule.",
+          "zh": "跟着示范读，或者看中文说日语。设备支持时在本机识别语音，再和汉字写法及假名比对打分，说对的内容会计入复习进度。"
+        },
+        "points": [
+          {
+            "en": "Listening questions in every practice",
+            "zh": "每次练习都有听力题"
+          },
+          {
+            "en": "Choose a listening-and-speaking, balanced or reading focus",
+            "zh": "可选听说为主、均衡或读写为主"
           }
         ]
       }

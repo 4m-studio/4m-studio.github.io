@@ -37,6 +37,7 @@
   --learnkorean:   linear-gradient(135deg, #a9c4ff 0%, #6f9bf2 50%, #3a6ee8 100%);
   --learnenglish:  linear-gradient(135deg, #cdee93 0%, #9cda4a 50%, #4caf3a 100%);
   --learncantonese: linear-gradient(135deg, #ffa08a 0%, #ff6a52 50%, #e3342c 100%);
+  --learnjapanese: linear-gradient(135deg, #ffd0e1 0%, #ffa1c5 50%, #ec6fa3 100%);
 
   /* Geometry */
   --r-sm: 12px;
@@ -1383,6 +1384,7 @@ main { overflow-x: clip; }
 .app-theme--light { --learnkorean: linear-gradient(135deg, #4f86ee 0%, #2e6ee6 50%, #1b45a8 100%); }
 .app-theme--light { --learnenglish: linear-gradient(135deg, #6cbf3c 0%, #3f9a2e 50%, #2a7420 100%); }
 .app-theme--light { --learncantonese: linear-gradient(135deg, #ff6a52 0%, #d92d2d 50%, #a90f1d 100%); }
+.app-theme--light { --learnjapanese: linear-gradient(135deg, #ee7dac 0%, #d9578d 50%, #a8325f 100%); }
 
 /* ---------- Hero carousel: autoplay, scrolling tab strip, phone layout (Sep 29) ---------- */
 /* Tab strip scrolls sideways when the apps don't fit; edges fade while there is more to swipe to. */
